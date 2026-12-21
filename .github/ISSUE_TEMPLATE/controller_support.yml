@@ -1,0 +1,102 @@
+name: Controller report
+description: A guitar or controller isn't recognised, has buttons mixed up, or works fine and you want to say so.
+title: "[Controller]: "
+labels: ["controller", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! Controller reports help us add built-in layouts so guitars work without any setup.
+
+        If your guitar isn't recognised, open it under **Controllers** and try **Guided Setup** first, then tell us how it went.
+
+  - type: dropdown
+    id: report-type
+    attributes:
+      label: What's this report about?
+      options:
+        - It isn't detected at all
+        - It's detected but buttons, strum, whammy or tilt are wrong
+        - Guided Setup didn't work
+        - It works, but something feels off (lag, double strums, missed inputs)
+        - It works perfectly, just letting you know
+    validations:
+      required: true
+
+  - type: input
+    id: model
+    attributes:
+      label: Controller model
+      description: Brand and exact model, and which console it's for, e.g. "Guitar Hero World Tour guitar for Xbox 360" or "CRKD Gibson Les Paul (Nintendo Switch)".
+    validations:
+      required: true
+
+  - type: dropdown
+    id: connection
+    attributes:
+      label: How is it connected?
+      options:
+        - USB cable
+        - Wireless dongle or receiver
+        - Bluetooth
+        - Through a Wii remote
+        - Through an adapter (please name it below)
+    validations:
+      required: true
+
+  - type: input
+    id: adapter
+    attributes:
+      label: Adapter, if any
+      placeholder: e.g. Raphnet Wii-to-USB, Mayflash, Santroller
+
+  - type: input
+    id: shown-as
+    attributes:
+      label: What does Rust Hero call it?
+      description: The name shown for it under **Controllers**, e.g. "Unrecognized Controller".
+
+  - type: input
+    id: ids
+    attributes:
+      label: USB IDs (if you know them)
+      description: The vendor and product ID, e.g. 1430:4748. On Windows they're in Device Manager > Properties > Details > Hardware Ids. On Linux run `lsusb`.
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Rust Hero version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: What happens?
+      description: Which buttons do what, what's wrong with strum, whammy or tilt, and whether the live tester on the controller's page shows the presses.
+    validations:
+      required: true
+
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics file
+      description: |
+        With the controller plugged in, save one with **Settings > Sound > Save diagnostics** and drag it here. It lists your controllers and leaves out your name and folders.
+
+        It's saved in:
+        - **Windows:** `%APPDATA%\Rust Hero\diagnostics\`
+        - **macOS:** `~/Library/Application Support/Rust Hero/diagnostics/`
+        - **Linux:** `~/.config/rust-hero/diagnostics/`

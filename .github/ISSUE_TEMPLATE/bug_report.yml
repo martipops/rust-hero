@@ -1,0 +1,141 @@
+name: Bug report
+description: Something in Rust Hero is broken or doesn't work as it should.
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please [search the open issues](https://github.com/martipops/rust-hero/issues) first. If it's already reported, add a 👍 and any new details there.
+
+        For security problems, don't use this form. See the [security policy](https://github.com/martipops/rust-hero/security/policy).
+
+  - type: input
+    id: version
+    attributes:
+      label: Rust Hero version
+      description: The version from the release you downloaded, e.g. 0.1.0.
+      placeholder: "0.1.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+
+  - type: input
+    id: os-version
+    attributes:
+      label: OS version
+      description: For example Windows 11 23H2, macOS 15.2, Ubuntu 24.04 or Arch.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: controller
+    attributes:
+      label: Controller
+      description: What were you playing with when it happened?
+      options:
+        - Wii guitar (through a Wii remote)
+        - USB guitar
+        - Wireless guitar with a dongle or receiver
+        - Bluetooth guitar
+        - Gamepad
+        - Keyboard
+        - Mouse
+        - Doesn't matter / not controller related
+    validations:
+      required: true
+
+  - type: input
+    id: controller-model
+    attributes:
+      label: Controller model
+      description: If it's a guitar, the exact model, e.g. "Xbox 360 GH World Tour Guitar" or "PDP Riffmaster (PS5)".
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen?
+      multiple: true
+      options:
+        - During a song
+        - Song list or search
+        - Browse songs (downloads)
+        - Practice
+        - Online play
+        - Local multiplayer
+        - Controllers or calibration
+        - Settings or profiles
+        - Results
+        - Starting the game
+        - Other
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What went wrong, and what did you expect instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Start from the main menu. If it only happens with one song, say which (name and charter) instead of attaching the song.
+      placeholder: |
+        1. Open Quick play
+        2. Pick a song and choose Expert
+        3. Pause and open Calibration
+        4. ...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: how-often
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Happened once
+    validations:
+      required: true
+
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics file
+      description: |
+        Save one with **Settings > Sound > Save diagnostics**, or close the game and run `rust-hero --diagnose` to include a sound test too. Then drag the file into this box. It leaves out your name and folders, but please look it over before you attach it.
+
+        It's saved in:
+        - **Windows:** `%APPDATA%\Rust Hero\diagnostics\`
+        - **macOS:** `~/Library/Application Support/Rust Hero/diagnostics/`
+        - **Linux:** `~/.config/rust-hero/diagnostics/`
+      placeholder: Drag the rust-hero-diagnostics-….txt file here.
+
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or video
+      description: Optional, but very helpful for anything you can see. Please don't include copyrighted songs or charts.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched the existing issues and this isn't a duplicate.
+          required: true
+        - label: I'm on the latest release, or I've said above which version I'm using.
+          required: true

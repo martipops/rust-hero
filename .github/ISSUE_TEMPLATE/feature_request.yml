@@ -1,0 +1,51 @@
+name: Feature request
+description: A small, clear idea for something Rust Hero should do. Bigger ideas go in Discussions first.
+title: "[Feature]: "
+labels: ["feature", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea! Please search the [open issues](https://github.com/martipops/rust-hero/issues) and [Ideas discussions](https://github.com/martipops/rust-hero/discussions/categories/ideas) first.
+
+        Bigger or open-ended ideas work better as a discussion, where others can weigh in. Opening a request doesn't mean it will be built.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Gameplay
+        - Song list, search or downloads
+        - Practice
+        - Online play
+        - Local multiplayer
+        - Controllers
+        - Menus and UI
+        - Graphics, effects and packs
+        - Sound
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would it help with?
+      description: What are you trying to do, and what gets in the way today?
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should the game do? If another game does it well, say which and how.
+    validations:
+      required: true
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Mockups, sketches or examples. Please don't include copyrighted songs or game files.
