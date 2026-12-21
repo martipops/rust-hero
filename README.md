@@ -24,7 +24,7 @@
 
 ---
 
-Rust Hero is a five-fret guitar rhythm game written from scratch in Rust. Point it at the songs you already have for Clone Hero and play them on a Wii guitar, a USB or Bluetooth guitar, or the keyboard, alone, with friends on the couch, or online with no server in between. The look is worn steel, fire and tube amps.
+Rust Hero is a five-fret guitar rhythm game written from scratch in Rust. Point it at the songs you already have for Clone Hero and play them on a Wii guitar, a USB or Bluetooth guitar, or the keyboard, alone, with friends on the couch, or online peer to peer with no game server to host. The look is worn steel, fire and tube amps.
 
 > [!NOTE]
 > Rust Hero is in early development. This repository is where releases, bug reports and discussions live. The game is closed source, so there's no code here.
@@ -62,9 +62,9 @@ Screenshots are coming with the first release.
 
 **Together**
 - Local multiplayer: up to four players on one screen, each with their own highway and profile. Join or drop out from the menus.
-- Online play with no server: invite friends, find games on your LAN, or share a join ticket. Password lobbies, spectating and synced band results.
+- Peer-to-peer online play with no game server to host: players connect directly when they can, and through a relay when they can't. Invite friends, find games on your LAN, or share a join ticket. Password lobbies, spectating and synced band results.
 - Songs one player is missing can be sent over by the others in the lobby.
-- A relay-only option for streamers that keeps your IP address hidden from other players.
+- An optional **Force relay only** mode for streamers: every connection goes through a relay, so other players don't see your IP address.
 
 **Make it yours**
 - Profiles with their own scores, note speed, highway length, lefty flip and tilt settings.
@@ -163,9 +163,9 @@ No. Rust Hero only reads Clone Hero's song folders. Its own settings, profiles, 
 </details>
 
 <details>
-<summary><b>Do I need a server or an account to play online?</b></summary>
+<summary><b>Do I need to host a server or make an account to play online?</b></summary>
 
-No. Online play connects players to each other directly, and falls back to a relay when a direct connection isn't possible. There's no account to make.
+No. Online play is peer to peer: there's no game server to host and no account to make. Players connect to each other directly when they can. When a direct connection isn't possible, the connection goes through a relay instead. Turn on **Force relay only** to always use a relay, so other players never see your IP address.
 
 </details>
 
