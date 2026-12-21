@@ -93,7 +93,7 @@ Grab the file for your system from the [latest release](https://github.com/marti
    ```sh
    xattr -dr com.apple.quarantine .
    ```
-3. Run `./rust-hero` from that folder.
+3. Open **Rust Hero** from that folder.
 
 </details>
 
@@ -107,7 +107,11 @@ Grab the file for your system from the [latest release](https://github.com/marti
    cd rust-hero-*-linux-x86_64
    ./rust-hero
    ```
-3. You need PipeWire, D-Bus and ALSA libraries, which most desktop distros already have. Wii remotes use BlueZ.
+3. You need glibc 2.35 or newer (Ubuntu 22.04, Debian 12, SteamOS 3 or later) and the PipeWire, D-Bus, ALSA and Fontconfig libraries, which most desktop distros already have. Wii remotes use BlueZ.
+4. If the folder has a `share` folder, copy it into `~/.local/share/` to add Rust Hero to your app menu:
+   ```sh
+   cp -r share/. ~/.local/share/
+   ```
 
 </details>
 
@@ -119,7 +123,7 @@ Each release has a `SHA256SUMS` file if you want to check your download.
 |---|---|
 | **Windows** | Windows 10 or 11, 64-bit, a CPU with SSE4.1 |
 | **macOS** | macOS 11 Big Sur or newer, Apple Silicon or Intel |
-| **Linux** | A recent 64-bit desktop distro with PipeWire, X11 or Wayland |
+| **Linux** | A 64-bit desktop distro with glibc 2.35 or newer (Ubuntu 22.04, Debian 12, SteamOS 3 or later), PipeWire, and X11 or Wayland |
 | **Graphics** | A GPU with Vulkan, Metal or DirectX 12 |
 | **Input** | A guitar controller, or the keyboard |
 
