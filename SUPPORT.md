@@ -8,13 +8,19 @@
 | Get a guitar working | [Controller report](https://github.com/martipops/rust-hero/issues/new?template=controller_support.yml) |
 | Report a security problem | [Security policy](SECURITY.md) |
 
-Before asking, check the [FAQ](README.md#faq) and search the existing issues and discussions.
+Before you ask, check the [FAQ](README.md#faq) and search the existing issues and discussions.
 
 ## Quick fixes
 
-- **Notes and music feel out of sync:** run **Guided Calibration** in **Settings > Calibration**.
-- **Songs don't show up:** add the folder under **Settings > Songs**. Each song needs a `notes.chart` or `notes.mid` and its audio, or a single `.sng` file.
-- **Wii remote won't connect on Linux:** hold **1** and **2** on the remote while in a menu, and don't pair it in the system's Bluetooth settings first. Under **Controllers**, turn on the Wii remote search for a minute of continuous searching.
-- **Wii remote won't connect on macOS or Windows:** pair the remote with your computer first, then press **A** on it.
-- **A USB guitar has its buttons mixed up:** open it under **Controllers** and run **Guided Setup**.
-- **macOS says the game is damaged or can't be opened:** see the macOS steps in the [install guide](README.md#install).
+If notes and music feel out of sync, run **Guided Calibration** in **Settings > Calibration**.
+
+If songs don't show up, add their folder under **Settings > Songs**. Each song needs a `notes.chart` or `notes.mid` with its audio, or a single `.sng` file.
+
+If a Wii remote won't connect:
+- On Linux, hold **1** and **2** on the remote while you're in a menu. Don't pair it in the system's Bluetooth settings first. If it still doesn't connect, turn on the Wii remote search under **Controllers** to keep searching for a minute.
+- On macOS, open **Controllers**, turn on **Pair a Wii remote** and press the red **SYNC** button under the battery cover. Holding 1 and 2 doesn't work on a Mac. After that first pairing, any button connects it.
+- On Windows, pair the remote with your computer first, then press **A** on it.
+
+If a USB guitar has its buttons mixed up, open it under **Controllers** and run **Guided Setup**.
+
+If macOS says the game is damaged or can't be opened, follow the macOS steps in the [download section](README.md#download).
