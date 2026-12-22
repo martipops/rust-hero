@@ -99,18 +99,54 @@ The steps below are for when the first release is out.
 
 ## Screenshots
 
-Screenshots are coming soon.
+<p align="center">
+  <img src=".github/assets/screenshots/01-star-power.png" alt="A song in star power, with lightning across the frets" width="100%">
+</p>
 
-<!--
-<p align="center">
-  <img src=".github/assets/screenshots/main-menu.png" alt="Main menu" width="49%">
-  <img src=".github/assets/screenshots/gameplay.png" alt="Gameplay" width="49%">
-</p>
-<p align="center">
-  <img src=".github/assets/screenshots/songs.png" alt="Song list" width="49%">
-  <img src=".github/assets/screenshots/online.png" alt="Online lobby" width="49%">
-</p>
--->
+<table>
+  <tr>
+    <td width="50%"><img src=".github/assets/screenshots/02-streak-flames.png" alt="Fire on the frets during a long streak"></td>
+    <td width="50%"><img src=".github/assets/screenshots/03-four-players.png" alt="Four players on one screen"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Fire on every hit</sub></td>
+    <td align="center"><sub>Four players on one screen</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src=".github/assets/screenshots/04-main-menu.png" alt="The main menu"></td>
+    <td width="50%"><img src=".github/assets/screenshots/05-songs.png" alt="The song list with a song's details"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Main menu</sub></td>
+    <td align="center"><sub>Your song list</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src=".github/assets/screenshots/07-browse-songs.png" alt="Browsing and downloading charts"></td>
+    <td width="50%"><img src=".github/assets/screenshots/06-results.png" alt="The results screen after a full combo"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Search and download charts in the game</sub></td>
+    <td align="center"><sub>Results</sub></td>
+  </tr>
+</table>
+
+<details>
+<summary>Online play</summary>
+
+<table>
+  <tr>
+    <td width="50%"><img src=".github/assets/screenshots/08-online-lobby.png" alt="An online lobby with room options"></td>
+    <td width="50%"><img src=".github/assets/screenshots/09-friends.png" alt="The friends list with an invite"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Online lobby</sub></td>
+    <td align="center"><sub>Friends and invites</sub></td>
+  </tr>
+</table>
+
+</details>
+
+<sub>All songs, names and scores in these screenshots are made-up demo data.</sub>
 
 ## Features
 
