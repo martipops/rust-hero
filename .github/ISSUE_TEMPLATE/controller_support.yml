@@ -27,7 +27,7 @@ body:
     id: model
     attributes:
       label: Controller model
-      description: Brand and exact model, and which console it's for, e.g. "Guitar Hero World Tour guitar for Xbox 360" or "CRKD Gibson Les Paul (Nintendo Switch)".
+      description: Brand and exact model, and which console it's for, e.g. "Guitar Hero World Tour guitar for Xbox 360" or "PDP Riffmaster for PS5".
     validations:
       required: true
 

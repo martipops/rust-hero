@@ -154,11 +154,11 @@ Same songs, different game. This is what each one has today, and what's still co
 |---|:---:|:---:|
 | **Only in Rust Hero** | | |
 | Search and download charts without leaving the game | ✅ | ❌ |
-| Wii guitars connect over Bluetooth by themselves, Mac included | ✅ | ❌ |
+| Pair a Wii guitar from inside the game, Mac included | ✅ | ❌ |
 | Friends list with online status and invites | ✅ | ❌ |
 | Players in a lobby send each other the songs they're missing | ✅ | ❌ |
-| Vote on the next song, or take turns picking | ✅ | ❌ |
-| Online lobbies | ✅ up to 32 players | ✅ up to 4 players |
+| Vote on the next song in a lobby, or have the pick rotate automatically | ✅ | ❌ |
+| Online lobby size | ✅ up to 32 peers | ✅ 4 players, plus spectators |
 | **Both** | | |
 | Five-fret guitar, bass, rhythm and keys | ✅ | ✅ |
 | `.chart`, `.mid` and `.sng` songs | ✅ | ✅ |
@@ -184,8 +184,8 @@ Same songs, different game. This is what each one has today, and what's still co
 
 - **Nothing floats over the notes.** Score, multiplier and streak are 3D props bolted to the highway, so the screen is just the board and the stage.
 - **Every hit throws a full flame,** even on fast runs. Fire on the frets, lightning in star power.
-- **Your Wii guitar just works.** Hold 1 and 2 on Linux, or pair once with the SYNC button on a Mac. Star power makes it rumble.
-- **Online with no server and no port forwarding.** Add friends, invite them, and play. If a direct connection fails it goes through a relay, and streamers can force the relay so nobody sees their IP.
+- **Pair your Wii guitar from inside the game.** Hold 1 and 2 on Linux, or pair once with the SYNC button on a Mac. Star power makes it rumble.
+- **Online with no server and no port forwarding.** Add friends, invite them, and play. If a direct connection fails it goes through a relay. Streamers can turn on **Force relay only** before joining a lobby so other players don't see their IP.
 - **Results tell you if you're rushing or dragging,** with your average timing and an early/late split.
 - **Calibrate mid-song.** Pause, change your delays, and see the highway move right there.
 - **Unpausing rewinds a second and a half** so you're not dropped back in cold.
@@ -227,7 +227,7 @@ No. Rust Hero only reads Clone Hero's song folders. Its settings, profiles, scor
 | Xbox 360 guitars, wired or with the wireless receiver | Built in |
 | PS3 Guitar Hero dongles | Built in |
 | Rock Band Stratocasters (Xbox 360, PS3, Wii) | Built in |
-| PDP Riffmaster, CRKD Gibson Les Paul, Santroller, Raphnet Wii-to-USB | Built in |
+| PDP Riffmaster, CRKD guitars, Santroller, Raphnet Wii-to-USB | Built in |
 | Any other USB or Bluetooth guitar or gamepad | Map it in about 15 seconds with **Guided Setup** on its page under **Controllers** |
 | Keyboard and mouse | Supported, and you can change the keys |
 
@@ -247,14 +247,14 @@ Not every guitar on this list has been tried on real hardware yet. If yours acts
 <details>
 <summary><b>Do I need a server or an account to play online?</b></summary>
 
-No. Online play is peer to peer: no server to host, no account to make. Players connect to each other directly when they can, and through a relay when they can't. Turn on **Force relay only** to always use the relay, so other players never see your IP address. You can add friends, invite them, find games on your network, or share a join ticket.
+No. Online play is peer to peer: no server to host, no account to make. Players connect to each other directly when they can, and through a relay when they can't. To keep your IP address hidden from other players, turn on **Force relay only** before you join a lobby. It takes effect from the next lobby you join, not the one you're already in. You can add friends, invite them, find games on your network, or share a join ticket.
 
 </details>
 
 <details>
 <summary><b>Is it free?</b></summary>
 
-Yes. Releases are free to download from this page.
+Yes. It's free to download, forever. It will never be a paid game.
 
 </details>
 
