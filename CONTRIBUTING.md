@@ -36,7 +36,7 @@ Reports that a guitar works fine are welcome too. Many of the built-in layouts h
 
 Start bigger ideas in [Discussions > Ideas](https://github.com/martipops/rust-hero/discussions) so others can weigh in. For a small, clear request, use the [feature request form](https://github.com/martipops/rust-hero/issues/new?template=feature_request.yml).
 
-Check the [roadmap](README.md#roadmap) and search first, since a lot is already planned. An open request doesn't mean it will be built, and nothing has a date.
+Check the [comparison table](README.md#rust-hero-vs-clone-hero) and search first, since a lot is already planned. An open request doesn't mean it will be built, and nothing has a date.
 
 ## Discussions etiquette
 

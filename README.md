@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>A rhythm game for your plastic guitar that plays your Clone Hero songs.</b>
+  <b>A guitar game built from scratch that plays your Clone Hero library, and does a bunch of things Clone Hero doesn't.</b>
 </p>
 
 <p align="center">
@@ -14,17 +14,12 @@
 
 <p align="center">
   <a href="#download">Download</a> ·
-  <a href="#features">Features</a> ·
-  <a href="#how-rust-hero-compares-to-clone-hero">Compared to Clone Hero</a> ·
-  <a href="#roadmap">Roadmap</a> ·
-  <a href="#controllers">Controllers</a> ·
+  <a href="#screenshots">Screenshots</a> ·
+  <a href="#rust-hero-vs-clone-hero">vs Clone Hero</a> ·
+  <a href="#whats-different">What's different</a> ·
   <a href="#faq">FAQ</a> ·
   <a href="#reporting-bugs">Report a bug</a>
 </p>
-
-Rust Hero is a five-fret guitar game built from scratch in Rust. Point it at the songs you already have for Clone Hero and play them on a Wii guitar, a USB or Bluetooth guitar, or your keyboard. Play alone, with up to four people on one screen, or online with friends. Everything is worn steel, fire and tube amps.
-
-The game is closed source. This repository holds the releases, bug reports and discussions, with no code.
 
 ## Download
 
@@ -148,115 +143,87 @@ The steps below are for when the first release is out.
 
 <sub>All songs, names and scores in these screenshots are made-up demo data.</sub>
 
-## Features
 
-### Your songs
-- Plays Clone Hero charts for guitar, bass, rhythm and keys, from Easy to Expert.
-- Finds your Clone Hero song folders by itself and never changes anything in them.
-- Search and download charts from Chorus Encore without leaving the game. New songs show up right away.
-- Big libraries stay quick to browse, with search, sorting, filters, favorites and setlists.
+## Rust Hero vs Clone Hero
 
-### Playing
-- Star power, HOPOs, taps, sustains with whammy, solos and lyrics.
-- Practice mode loops any run of sections at the speed you pick. Away from 100% you hear a click track instead of the music for now.
-- Play songs anywhere from half speed to double speed.
-- Unpausing rewinds a moment so you can get back in, and long breaks get a countdown.
-- Modifiers if you want a challenge: all strums, mirror, strumless HOPOs, precision timing, Brutal and Lights Out.
-- A guided calibration gets your audio and video in sync, and you can fine-tune it from the pause menu mid-song.
-- You can't fail out of a song unless you turn that on.
+Same songs, different game. This is what each one has today, and what's still coming to Rust Hero.
 
-### Playing together
-- Up to four players on one screen, each with their own highway and profile. Join or drop out from almost any menu.
-- Online play is peer to peer, so nobody has to run a server. Invite friends, find games on your network, or share a join ticket.
-- If a song in the lobby is missing for you, another player can send it over.
-- Password lobbies, spectating and shared band results.
-- Streamers can force every connection through a relay so other players never see their IP address.
-
-### Making it yours
-- Profiles keep their own scores, note speed, highway length, lefty flip and tilt settings.
-- Packs can swap out the notes, highway, sounds and effects, and Clone Hero `colors.ini` files work too.
-- Graphics go from Performance to Full, so you can trade looks for speed.
-
-## How Rust Hero compares to Clone Hero
-
-Rust Hero reads the same songs as Clone Hero, but the two games don't do all the same things yet. Planned items are on the [roadmap](#roadmap) and have no dates.
-
-<sub>Compared with Clone Hero v1.1, last checked December 2026. If something here is wrong or out of date, please [open an issue](https://github.com/martipops/rust-hero/issues).</sub>
+✅ has it · 🟡 planned or partly there · ❌ doesn't have it
 
 | | Rust Hero | Clone Hero |
-|---|---|---|
+|---|:---:|:---:|
+| **Only in Rust Hero** | | |
+| Search and download charts without leaving the game | ✅ | ❌ |
+| Wii guitars connect over Bluetooth by themselves, Mac included | ✅ | ❌ |
+| Friends list with online status and invites | ✅ | ❌ |
+| Players in a lobby send each other the songs they're missing | ✅ | ❌ |
+| Vote on the next song, or take turns picking | ✅ | ❌ |
+| Online lobbies | ✅ up to 32 players | ✅ up to 4 players |
+| **Both** | | |
 | Five-fret guitar, bass, rhythm and keys | ✅ | ✅ |
 | `.chart`, `.mid` and `.sng` songs | ✅ | ✅ |
 | Local multiplayer on one screen | ✅ | ✅ |
-| Online play | ✅ Peer to peer: invite friends, join on your network, or share a ticket. No server to set up | ✅ Create or join a server by address, or pick one from the server list |
-| Songs in an online lobby | ✅ Browse everyone's songs together, and players can send each other songs they're missing | ✅ Plays songs that everyone in the lobby already has |
-| Practice mode | ✅ At speeds other than 100% you hear a click track instead of the music for now | ✅ The music keeps playing at any speed |
+| Password lobbies and spectating | ✅ | ✅ |
 | Song speed, modifiers and setlists | ✅ | ✅ |
-| Songs included with the game | Planned | ✅ |
-| Drums | Planned | ✅ |
-| Six-fret guitar | Planned | ✅ |
-| Versus mode | Planned | ✅ |
-| Global leaderboards | Planned | ✅ |
-| Public server list and dedicated servers | Planned | ✅ |
-| Video backgrounds | Planned | ✅ |
-| Sync offset for a single song | Planned | ✅ |
-| Interface languages | English only for now | ✅ Many languages |
+| Calibration tool | ✅ | ✅ |
+| **Still coming to Rust Hero** | | |
+| Practice with the music at any speed | 🟡 music at 100%, click track at other speeds | ✅ |
+| Drums | 🟡 | ✅ |
+| Six-fret guitar | 🟡 | ✅ |
+| Versus mode | 🟡 | ✅ |
+| Global leaderboards | 🟡 | ✅ |
+| Public server list | 🟡 | ✅ |
+| Songs included with the game | 🟡 | ✅ |
+| Video backgrounds | 🟡 | ✅ |
+| Sync offset for a single song | 🟡 | ✅ |
+| Interface languages | 🟡 English only for now | ✅ |
 
-## Roadmap
+<sub>Compared with Clone Hero v1.1, checked December 2026. Something wrong or out of date? <a href="https://github.com/martipops/rust-hero/issues">Open an issue</a> and it gets fixed.</sub>
 
-What's being worked on, roughly in order. Plans can change, and there are no dates.
+## What's different
 
-### Now: getting the first pre-release ready
-- Testing on real hardware: USB and Bluetooth guitars, and online play between two computers.
-- A few free songs that come with the game and play offline.
-- A clear first-launch path for getting songs: browse and download, add a folder, or play the included songs.
-- Warnings for songs with missing audio, before you start them.
-- If the game ever crashes, it offers to save a report you can attach to a bug.
-- Confirmation before quitting the game or ending a practice session.
-- Buttons in Settings to open your songs and log folders, and a way to open a song's folder from the song list.
-- A reset-to-default option on every settings page.
+- **Nothing floats over the notes.** Score, multiplier and streak are 3D props bolted to the highway, so the screen is just the board and the stage.
+- **Every hit throws a full flame,** even on fast runs. Fire on the frets, lightning in star power.
+- **Your Wii guitar just works.** Hold 1 and 2 on Linux, or pair once with the SYNC button on a Mac. Star power makes it rumble.
+- **Online with no server and no port forwarding.** Add friends, invite them, and play. If a direct connection fails it goes through a relay, and streamers can force the relay so nobody sees their IP.
+- **Results tell you if you're rushing or dragging,** with your average timing and an early/late split.
+- **Calibrate mid-song.** Pause, change your delays, and see the highway move right there.
+- **Unpausing rewinds a second and a half** so you're not dropped back in cold.
+- **Tune how hits feel.** Three feedback styles, each with its own impact, wave and motion levels.
+- **Three copies of the same chart show up once,** with a badge saying how many you have.
+- **Packs can swap the notes, highway, sounds and effects,** and Clone Hero `colors.ini` files load too.
 
-### Next: soon after release
-- Practice with the music at any speed, with a choice to keep the pitch.
-- Exact loop points in practice, and changing speed without pausing.
-- An easier timing window for learning, and a way to see the timing window on the highway in practice.
-- A history of your runs, with section accuracy, plus saved band scores.
-- Skipping a song in a setlist from the pause menu, and a warning when a setlist song lacks your part.
-- Dead zone and sensitivity settings for controllers.
-- A sync offset for a single song, separate from your calibration.
-- Picking your audio device, monitor and render resolution in Settings.
-- A gamepad mode that plays notes on button press.
-- FLAC audio support.
+## FAQ
 
-### Later
-- Drums, including pro drums and five-lane charts.
-- Six-fret guitar and bass.
-- Versus mode, locally and online.
-- Global leaderboards and a public server list.
-- Importing a playlist from a link or a list of songs.
-- Video backgrounds.
-- More interface languages.
-- Highway and color choices for each player.
-- Tools for streamers, such as a now-playing text file for OBS.
-- An AppImage or Flatpak for Linux, and a check for updates.
+<details>
+<summary><b>Is this Clone Hero?</b></summary>
 
-Have an idea that isn't here? Post it in [Discussions](https://github.com/martipops/rust-hero/discussions/categories/ideas).
+No. Rust Hero is its own game, written from scratch. It reads the same song formats so your library works, and it isn't affiliated with Clone Hero or its developers.
 
-## System requirements
+</details>
 
-| | Minimum |
-|---|---|
-| Windows | Windows 10 or 11, 64-bit, a CPU with SSE4.1 |
-| macOS | macOS 11 Big Sur or newer, Apple Silicon or Intel |
-| Linux | A 64-bit desktop distro with glibc 2.35 or newer (Ubuntu 22.04, Debian 12, SteamOS 3 or later), PipeWire, and X11 or Wayland |
-| Graphics | A GPU with Vulkan, Metal or DirectX 12 |
-| Input | A guitar controller, or the keyboard |
+<details>
+<summary><b>Can I use my Clone Hero songs?</b></summary>
 
-## Controllers
+Yes. If Clone Hero is installed, Rust Hero finds its song folders by itself. You can add any other folder under **Settings > Songs**. It plays song folders with a `notes.chart` or `notes.mid`, and `.sng` files. Audio can be OGG, MP3, WAV or Opus. FLAC isn't supported yet.
+
+Need songs? **Browse songs** on the main menu searches the Chorus Encore library and downloads charts straight into your list.
+
+</details>
+
+<details>
+<summary><b>Will it mess with my Clone Hero folders or scores?</b></summary>
+
+No. Rust Hero only reads Clone Hero's song folders. Its settings, profiles, scores and song list live in their own folder.
+
+</details>
+
+<details>
+<summary><b>Do my controllers work?</b></summary>
 
 | Controller | Status |
 |---|---|
-| Wii guitars, through a Wii remote | Supported. On Linux, hold **1** and **2** on the remote while you're in a menu. On macOS, pair it once from **Controllers** with the red **SYNC** button under the battery cover, then any button connects it. On Windows, pair the remote with your computer first, then press **A**. |
+| Wii guitars, through a Wii remote | Supported, see the next question |
 | Xbox 360 guitars, wired or with the wireless receiver | Built in |
 | PS3 Guitar Hero dongles | Built in |
 | Rock Band Stratocasters (Xbox 360, PS3, Wii) | Built in |
@@ -264,49 +231,59 @@ Have an idea that isn't here? Post it in [Discussions](https://github.com/martip
 | Any other USB or Bluetooth guitar or gamepad | Map it in about 15 seconds with **Guided Setup** on its page under **Controllers** |
 | Keyboard and mouse | Supported, and you can change the keys |
 
-Not every guitar here has been tried on real hardware yet. If yours misbehaves or isn't listed, please [send a controller report](https://github.com/martipops/rust-hero/issues/new?template=controller_support.yml). Reports that a guitar works fine help too.
-
-## FAQ
-
-<details>
-<summary><b>Is this Clone Hero?</b></summary>
-
-No. Rust Hero is a separate game built from scratch. It reads the same song formats so you can use the library you already have, and it isn't affiliated with Clone Hero or its developers.
+Not every guitar on this list has been tried on real hardware yet. If yours acts up or isn't listed, [send a controller report](https://github.com/martipops/rust-hero/issues/new?template=controller_support.yml). Telling us it works fine helps too.
 
 </details>
 
 <details>
-<summary><b>Where do I get songs?</b></summary>
+<summary><b>How do I connect a Wii guitar?</b></summary>
 
-Use **Browse songs** in the main menu to search and download charts, or add any folder of Clone Hero songs under **Settings > Songs**. If you have Clone Hero installed, Rust Hero picks up its song folders by itself.
-
-</details>
-
-<details>
-<summary><b>Will it touch my Clone Hero folders or scores?</b></summary>
-
-No. Rust Hero only reads Clone Hero's song folders. Its own settings, profiles, scores and song list live in a separate folder.
+- **Linux:** in any menu, hold **1** and **2** on the remote until the lights flash. Don't pair it in your Bluetooth settings first.
+- **macOS:** open **Controllers**, turn on **Pair a Wii remote**, then press the red **SYNC** button under the battery cover. Allow Bluetooth if macOS asks. You only do this once. After that, any button on the remote connects it. Holding 1 and 2 doesn't work on a Mac.
+- **Windows:** pair the remote with Windows first, then press **A** on it. This hasn't been tried with a real remote yet.
 
 </details>
 
 <details>
-<summary><b>Do I need to host a server or make an account to play online?</b></summary>
+<summary><b>Do I need a server or an account to play online?</b></summary>
 
-No. Online play is peer to peer: there's no game server to host and no account to make. Players connect to each other directly when they can. When a direct connection isn't possible, the connection goes through a relay instead. Turn on **Force relay only** to always use a relay, so other players never see your IP address.
+No. Online play is peer to peer: no server to host, no account to make. Players connect to each other directly when they can, and through a relay when they can't. Turn on **Force relay only** to always use the relay, so other players never see your IP address. You can add friends, invite them, find games on your network, or share a join ticket.
 
 </details>
 
 <details>
-<summary><b>Why is there no source code here?</b></summary>
+<summary><b>Is it free?</b></summary>
 
-Rust Hero is closed source for now. This repository is for releases, bug reports, controller reports and discussions.
+Yes. Releases are free to download from this page.
+
+</details>
+
+<details>
+<summary><b>Is it open source?</b></summary>
+
+Not yet. Rust Hero is closed source for its first releases, so there's no code here, just releases, bug reports and discussions. Whether and when that changes hasn't been decided.
+
+</details>
+
+<details>
+<summary><b>What do I need to run it?</b></summary>
+
+| | Minimum |
+|---|---|
+| Windows | Windows 10 or 11, 64-bit, a CPU with SSE4.1 |
+| macOS | macOS 11 Big Sur or newer, Apple Silicon or Intel |
+| Linux | 64-bit, glibc 2.35 or newer (Ubuntu 22.04, Debian 12, SteamOS 3 or later), PipeWire, X11 or Wayland |
+| Graphics | A GPU with Vulkan, Metal or DirectX 12 |
+| Input | A guitar controller, or the keyboard |
+
+On an older or integrated GPU, set **Graphics** to **Performance**. It hasn't been tested on a wide range of machines yet, so if it runs badly on yours, a [bug report](https://github.com/martipops/rust-hero/issues/new?template=bug_report.yml) with your diagnostics file helps.
 
 </details>
 
 <details>
 <summary><b>My notes and music feel out of sync.</b></summary>
 
-Run **Guided Calibration** in **Settings > Calibration**. TVs and wireless headphones add delay, and calibrating takes it back out.
+Run **Guided Calibration** in **Settings > Calibration**. TVs and wireless headphones add delay, and calibrating takes it back out. You can also fine-tune it from the pause menu mid-song.
 
 </details>
 
@@ -333,11 +310,5 @@ Diagnostics files are saved in:
 | Linux | `~/.config/rust-hero/diagnostics/` |
 
 Found a security problem? Please don't open an issue. See [SECURITY.md](SECURITY.md).
-
-## Links
-
-- [Releases](https://github.com/martipops/rust-hero/releases)
-- [Discussions](https://github.com/martipops/rust-hero/discussions) for questions, ideas and showing off your runs
-- [Contributing](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md)
 
 <p align="center"><sub>Rust Hero is not affiliated with Clone Hero, Guitar Hero, Rock Band, Activision, Harmonix or Nintendo. Trademarks belong to their owners.</sub></p>
