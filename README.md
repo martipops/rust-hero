@@ -141,7 +141,7 @@ The steps below are for when the first release is out.
 
 </details>
 
-<sub>All songs, names and scores in these screenshots are made-up demo data.</sub>
+<sub>The songs in these screenshots are public-domain classical pieces, and the player names, IDs and scores are made-up demo data.</sub>
 
 
 ## Rust Hero vs Clone Hero
