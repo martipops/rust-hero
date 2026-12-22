@@ -10,10 +10,6 @@
   <a href="#download"><img alt="First pre-release coming soon" src="https://img.shields.io/badge/pre--release-coming%20soon-b5532a"></a>
   <img alt="Windows, macOS and Linux" src="https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux-6b6f73">
   <a href="https://github.com/martipops/rust-hero/discussions"><img alt="Discussions" src="https://img.shields.io/github/discussions/martipops/rust-hero?color=6b6f73"></a>
-  <!-- After the first release, swap the first badge for these two:
-  <a href="https://github.com/martipops/rust-hero/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/martipops/rust-hero?include_prereleases&label=release&color=b5532a"></a>
-  <a href="https://github.com/martipops/rust-hero/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/martipops/rust-hero/total?color=6b6f73"></a>
-  -->
 </p>
 
 <p align="center">
@@ -33,7 +29,7 @@ The game is closed source. This repository holds the releases, bug reports and d
 ## Download
 
 > [!IMPORTANT]
-> There's no public release yet. The first pre-release is coming soon. To hear when it's out, click **Watch** at the top of this page, then **Custom**, then tick **Releases**.
+> There's no public release yet, so there's nothing to download today. The first pre-release is coming soon. To hear when it's out, click **Watch** at the top of this page, choose **Custom**, tick **Releases** and click **Apply**.
 
 <table>
   <tr>
@@ -43,21 +39,23 @@ The game is closed source. This repository holds the releases, bug reports and d
   </tr>
   <tr>
     <td align="center">
-      <a href="https://github.com/martipops/rust-hero/releases/latest"><img alt="Download for Windows" src="https://img.shields.io/badge/Download-Windows-b5532a?style=for-the-badge"></a><br>
-      <sub>Windows 10 or 11, 64-bit<br><code>windows-x86_64.zip</code></sub>
+      <a href="https://github.com/martipops/rust-hero/releases"><img alt="Windows: coming soon" src="https://img.shields.io/badge/Windows-coming%20soon-555a5e?style=for-the-badge"></a><br>
+      <sub>Windows 10 or 11, 64-bit</sub>
     </td>
     <td align="center">
-      <a href="https://github.com/martipops/rust-hero/releases/latest"><img alt="Download for macOS" src="https://img.shields.io/badge/Download-macOS-b5532a?style=for-the-badge"></a><br>
-      <sub>macOS 11 or newer, Apple Silicon and Intel<br><code>macos-universal.tar.gz</code></sub>
+      <a href="https://github.com/martipops/rust-hero/releases"><img alt="macOS: coming soon" src="https://img.shields.io/badge/macOS-coming%20soon-555a5e?style=for-the-badge"></a><br>
+      <sub>macOS 11 or newer, Apple Silicon and Intel</sub>
     </td>
     <td align="center">
-      <a href="https://github.com/martipops/rust-hero/releases/latest"><img alt="Download for Linux" src="https://img.shields.io/badge/Download-Linux-b5532a?style=for-the-badge"></a><br>
-      <sub>64-bit, glibc 2.35 or newer<br><code>linux-x86_64.tar.gz</code></sub>
+      <a href="https://github.com/martipops/rust-hero/releases"><img alt="Linux: coming soon" src="https://img.shields.io/badge/Linux-coming%20soon-555a5e?style=for-the-badge"></a><br>
+      <sub>64-bit, glibc 2.35 or newer</sub>
     </td>
   </tr>
 </table>
 
-Songs aren't included. Bring your own, or download charts from inside the game. Each release also has a `SHA256SUMS` file if you want to check your download.
+When a release is out, it will be on the [Releases page](https://github.com/martipops/rust-hero/releases) with one file for each system and a `SHA256SUMS` file to check your download. Songs won't be included: bring your own, or download charts from inside the game.
+
+The steps below are for when the first release is out.
 
 <details>
 <summary><b>Installing on Windows</b></summary>
@@ -101,7 +99,7 @@ Songs aren't included. Bring your own, or download charts from inside the game. 
 
 ## Screenshots
 
-Screenshots will be here with the first release.
+Screenshots are coming soon.
 
 <!--
 <p align="center">
@@ -156,7 +154,6 @@ Rust Hero reads the same songs as Clone Hero, but the two games don't do all the
 | Local multiplayer on one screen | ✅ | ✅ |
 | Online play | ✅ Peer to peer: invite friends, join on your network, or share a ticket. No server to set up | ✅ Create or join a server by address, or pick one from the server list |
 | Songs in an online lobby | ✅ Browse everyone's songs together, and players can send each other songs they're missing | ✅ Plays songs that everyone in the lobby already has |
-| Wii guitars | ✅ Connect straight to the game | No direct support |
 | Practice mode | ✅ At speeds other than 100% you hear a click track instead of the music for now | ✅ The music keeps playing at any speed |
 | Song speed, modifiers and setlists | ✅ | ✅ |
 | Songs included with the game | Planned | ✅ |
@@ -280,8 +277,16 @@ Run **Guided Calibration** in **Settings > Calibration**. TVs and wireless headp
 ## Reporting bugs
 
 1. Check the [open issues](https://github.com/martipops/rust-hero/issues) to see if someone already reported it.
-2. Save a diagnostics file from **Settings > Sound > Save diagnostics**. To include a sound test too, close the game and run `rust-hero --diagnose`. The file leaves out your name and folders.
+2. Save a diagnostics file from **Settings > Sound > Save diagnostics**. The file leaves out your name and folders.
 3. [Open a bug report](https://github.com/martipops/rust-hero/issues/new?template=bug_report.yml) and attach the file.
+
+To include a sound test in the file, close the game, open a terminal in the folder you unpacked the game into, and run the line for your system:
+
+| System | Command |
+|---|---|
+| Windows (PowerShell) | `.\rust-hero.exe --diagnose` |
+| macOS | `"./Rust Hero.app/Contents/MacOS/rust-hero" --diagnose` |
+| Linux | `./rust-hero --diagnose` |
 
 Diagnostics files are saved in:
 

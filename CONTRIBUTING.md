@@ -5,7 +5,7 @@ Thanks for helping out. Rust Hero is closed source, so this repository has no co
 ## Reporting bugs
 
 1. Search the [open issues](https://github.com/martipops/rust-hero/issues) first. If someone already reported it, add a 👍 and any new details there instead of opening a new issue.
-2. Save a diagnostics file. In the game go to **Settings > Sound > Save diagnostics**. For a sound test as well, close the game and run `rust-hero --diagnose`. The file leaves out your name and folders, and song names are left out unless you turn on **Song names in diagnostics**.
+2. Save a diagnostics file. In the game go to **Settings > Sound > Save diagnostics**. To add a sound test, run the game with `--diagnose` as shown in the [README](README.md#reporting-bugs). The file leaves out your name and folders, and song names are left out unless you turn on **Song names in diagnostics**.
 3. [Open a bug report](https://github.com/martipops/rust-hero/issues/new?template=bug_report.yml) and attach the file.
 
 Diagnostics files are saved in:
