@@ -15,8 +15,8 @@
 <p align="center">
   <a href="#download">Download</a> ·
   <a href="#screenshots">Screenshots</a> ·
+  <a href="#main-features">Main features</a> ·
   <a href="#rust-hero-vs-clone-hero">vs Clone Hero</a> ·
-  <a href="#whats-different">What's different</a> ·
   <a href="#faq">FAQ</a> ·
   <a href="#reporting-bugs">Report a bug</a>
 </p>
@@ -49,6 +49,8 @@
 </table>
 
 When a release is out, it will be on the [Releases page](https://github.com/martipops/rust-hero/releases) with one file for each system and a `SHA256SUMS` file to check your download. Songs won't be included: bring your own, or download charts from inside the game.
+
+Rust Hero plays only five-fret parts for now (guitar, co-op, rhythm, bass and keys), and drums and six-fret guitar and bass are planned.
 
 The steps below are for when the first release is out.
 
@@ -95,33 +97,21 @@ The steps below are for when the first release is out.
 ## Screenshots
 
 <p align="center">
-  <img src=".github/assets/screenshots/01-star-power.png" alt="A song in star power, with lightning across the frets" width="100%">
+  <img src=".github/assets/screenshots/02-streak-flames.png" alt="Fire on the frets during a long streak" width="100%">
 </p>
 
 <table>
   <tr>
-    <td width="50%"><img src=".github/assets/screenshots/02-streak-flames.png" alt="Fire on the frets during a long streak"></td>
+    <td width="50%"><img src=".github/assets/screenshots/01-star-power.png" alt="A song in star power, with lightning across the frets"></td>
     <td width="50%"><img src=".github/assets/screenshots/03-four-players.png" alt="Four players on one screen"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Fire on every hit</sub></td>
-    <td align="center"><sub>Four players on one screen</sub></td>
   </tr>
   <tr>
     <td width="50%"><img src=".github/assets/screenshots/04-main-menu.png" alt="The main menu"></td>
     <td width="50%"><img src=".github/assets/screenshots/05-songs.png" alt="The song list with a song's details"></td>
   </tr>
   <tr>
-    <td align="center"><sub>Main menu</sub></td>
-    <td align="center"><sub>Your song list</sub></td>
-  </tr>
-  <tr>
     <td width="50%"><img src=".github/assets/screenshots/07-browse-songs.png" alt="Browsing and downloading charts"></td>
     <td width="50%"><img src=".github/assets/screenshots/06-results.png" alt="The results screen after a full combo"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Search and download charts in the game</sub></td>
-    <td align="center"><sub>Results</sub></td>
   </tr>
 </table>
 
@@ -133,16 +123,18 @@ The steps below are for when the first release is out.
     <td width="50%"><img src=".github/assets/screenshots/08-online-lobby.png" alt="An online lobby with room options"></td>
     <td width="50%"><img src=".github/assets/screenshots/09-friends.png" alt="The friends list with an invite"></td>
   </tr>
-  <tr>
-    <td align="center"><sub>Online lobby</sub></td>
-    <td align="center"><sub>Friends and invites</sub></td>
-  </tr>
 </table>
 
 </details>
 
 <sub>The songs in these screenshots are public-domain classical pieces, and the player names, IDs and scores are made-up demo data.</sub>
 
+## Main features
+
+- **Play online without a server.** Add a friend, invite them and play. Nobody has to host a server or open a port.
+- **Missing a song? Your friend sends it.** Players in a lobby get the songs they don't have from each other.
+- **Get charts in the game.** Search Chorus Encore and download straight into your song list.
+- **Pair a Wii guitar in the game,** on Linux and Mac.
 
 ## Rust Hero vs Clone Hero
 
@@ -153,6 +145,7 @@ Same songs, different game. This is what each one has today, and what's still co
 | | Rust Hero | Clone Hero |
 |---|:---:|:---:|
 | **Only in Rust Hero** | | |
+| Peer-to-peer online: no server to run, no port to open | ✅ | ❌ join a server or host one |
 | Search and download charts without leaving the game | ✅ | ❌ |
 | Pair a Wii guitar from inside the game, Mac included | ✅ | ❌ |
 | Friends list with online status and invites | ✅ | ❌ |
@@ -168,8 +161,8 @@ Same songs, different game. This is what each one has today, and what's still co
 | Calibration tool | ✅ | ✅ |
 | **Still coming to Rust Hero** | | |
 | Practice with the music at any speed | 🟡 music at 100%, click track at other speeds | ✅ |
-| Drums | 🟡 | ✅ |
-| Six-fret guitar | 🟡 | ✅ |
+| Drums | 🟡 not playable yet | ✅ |
+| Six-fret guitar and bass | 🟡 not playable yet | ✅ |
 | Versus mode | 🟡 | ✅ |
 | Global leaderboards | 🟡 | ✅ |
 | Public server list | 🟡 | ✅ |
@@ -179,19 +172,6 @@ Same songs, different game. This is what each one has today, and what's still co
 | Interface languages | 🟡 English only for now | ✅ |
 
 <sub>Compared with Clone Hero v1.1, checked December 2026. Something wrong or out of date? <a href="https://github.com/martipops/rust-hero/issues">Open an issue</a> and it gets fixed.</sub>
-
-## What's different
-
-- **Nothing floats over the notes.** Score, multiplier and streak are 3D props bolted to the highway, so the screen is just the board and the stage.
-- **Every hit throws a full flame,** even on fast runs. Fire on the frets, lightning in star power.
-- **Pair your Wii guitar from inside the game.** Hold 1 and 2 on Linux, or pair once with the SYNC button on a Mac. Star power makes it rumble.
-- **Online with no server and no port forwarding.** Add friends, invite them, and play. If a direct connection fails it goes through a relay. Streamers can turn on **Force relay only** before joining a lobby so other players don't see their IP.
-- **Results tell you if you're rushing or dragging,** with your average timing and an early/late split.
-- **Calibrate mid-song.** Pause, change your delays, and see the highway move right there.
-- **Unpausing rewinds a second and a half** so you're not dropped back in cold.
-- **Tune how hits feel.** Three feedback styles, each with its own impact, wave and motion levels.
-- **Three copies of the same chart show up once,** with a badge saying how many you have.
-- **Packs can swap the notes, highway, sounds and effects,** and Clone Hero `colors.ini` files load too.
 
 ## FAQ
 
@@ -310,5 +290,9 @@ Diagnostics files are saved in:
 | Linux | `~/.config/rust-hero/diagnostics/` |
 
 Found a security problem? Please don't open an issue. See [SECURITY.md](SECURITY.md).
+
+<p align="center">
+  <a href="https://slint.dev/"><img alt="Made with Slint" src="https://raw.githubusercontent.com/slint-ui/slint/master/logo/MadeWithSlint-logo-whitebg.png" height="40"></a>
+</p>
 
 <p align="center"><sub>Rust Hero is not affiliated with Clone Hero, Guitar Hero, Rock Band, Activision, Harmonix or Nintendo. Trademarks belong to their owners.</sub></p>
