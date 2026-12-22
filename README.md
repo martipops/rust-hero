@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="#download"><img alt="First pre-release coming soon" src="https://img.shields.io/badge/pre--release-coming%20soon-b5532a"></a>
+  <a href="https://github.com/martipops/rust-hero/releases"><img alt="v0.1.0-pre.1" src="https://img.shields.io/badge/pre--release-v0.1.0--pre.1-b5532a"></a>
   <img alt="Windows, macOS and Linux" src="https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux-6b6f73">
   <a href="https://github.com/martipops/rust-hero/discussions"><img alt="Discussions" src="https://img.shields.io/github/discussions/martipops/rust-hero?color=6b6f73"></a>
 </p>
@@ -23,8 +23,7 @@
 
 ## Download
 
-> [!IMPORTANT]
-> There's no public release yet, so there's nothing to download today. The first pre-release is coming soon. To hear when it's out, click **Watch** at the top of this page, choose **Custom**, tick **Releases** and click **Apply**.
+This early test build supports five-fret parts only. Windows has had the least testing. [Bug reports](#reporting-bugs) are welcome.
 
 <table>
   <tr>
@@ -34,32 +33,28 @@
   </tr>
   <tr>
     <td align="center">
-      <a href="https://github.com/martipops/rust-hero/releases"><img alt="Windows: coming soon" src="https://img.shields.io/badge/Windows-coming%20soon-555a5e?style=for-the-badge"></a><br>
+      <a href="https://github.com/martipops/rust-hero/releases/download/v0.1.0-pre.1/rust-hero-0.1.0-pre.1-windows-x86_64.zip"><img alt="Download for Windows" src="https://img.shields.io/badge/Download-Windows-b5532a?style=for-the-badge"></a><br>
       <sub>Windows 10 or 11, 64-bit</sub>
     </td>
     <td align="center">
-      <a href="https://github.com/martipops/rust-hero/releases"><img alt="macOS: coming soon" src="https://img.shields.io/badge/macOS-coming%20soon-555a5e?style=for-the-badge"></a><br>
+      <a href="https://github.com/martipops/rust-hero/releases/download/v0.1.0-pre.1/rust-hero-0.1.0-pre.1-macos-universal.tar.gz"><img alt="Download for macOS" src="https://img.shields.io/badge/Download-macOS-b5532a?style=for-the-badge"></a><br>
       <sub>macOS 11 or newer, Apple Silicon and Intel</sub>
     </td>
     <td align="center">
-      <a href="https://github.com/martipops/rust-hero/releases"><img alt="Linux: coming soon" src="https://img.shields.io/badge/Linux-coming%20soon-555a5e?style=for-the-badge"></a><br>
+      <a href="https://github.com/martipops/rust-hero/releases/download/v0.1.0-pre.1/rust-hero-0.1.0-pre.1-linux-x86_64.tar.gz"><img alt="Download for Linux" src="https://img.shields.io/badge/Download-Linux-b5532a?style=for-the-badge"></a><br>
       <sub>64-bit, glibc 2.35 or newer</sub>
     </td>
   </tr>
 </table>
 
-When a release is out, it will be on the [Releases page](https://github.com/martipops/rust-hero/releases) with one file for each system and a `SHA256SUMS` file to check your download. Songs won't be included: bring your own, or download charts from inside the game.
-
-Rust Hero plays only five-fret parts for now (guitar, co-op, rhythm, bass and keys), and drums and six-fret guitar and bass are planned.
-
-The steps below are for when the first release is out.
+Check your download against [SHA256SUMS](https://github.com/martipops/rust-hero/releases/download/v0.1.0-pre.1/SHA256SUMS). Bring your own songs or download charts in the game.
 
 <details>
 <summary><b>Installing on Windows</b></summary>
 
-1. Download `rust-hero-<version>-windows-x86_64.zip`.
+1. Download `rust-hero-0.1.0-pre.1-windows-x86_64.zip`.
 2. Right-click it and choose **Extract All**.
-3. Open the folder and run `rust-hero.exe`.
+3. Open `rust-hero-0.1.0-pre.1-windows-x86_64` and run `rust-hero.exe`.
 4. The game isn't signed yet, so Windows SmartScreen may warn you. Click **More info**, then **Run anyway**.
 
 </details>
@@ -67,10 +62,10 @@ The steps below are for when the first release is out.
 <details>
 <summary><b>Installing on macOS</b></summary>
 
-1. Download `rust-hero-<version>-macos-universal.tar.gz` and double-click it to unpack.
-2. The game isn't notarized yet, so macOS blocks it the first time. Open Terminal in the unpacked folder and run:
+1. Download `rust-hero-0.1.0-pre.1-macos-universal.tar.gz` and double-click it to unpack.
+2. The game isn't notarized yet, so macOS blocks it the first time. Open Terminal inside `rust-hero-0.1.0-pre.1-macos-universal` and run:
    ```sh
-   xattr -dr com.apple.quarantine .
+   xattr -dr com.apple.quarantine "Rust Hero.app"
    ```
 3. Open **Rust Hero** from that folder.
 
@@ -79,11 +74,11 @@ The steps below are for when the first release is out.
 <details>
 <summary><b>Installing on Linux</b></summary>
 
-1. Download `rust-hero-<version>-linux-x86_64.tar.gz`.
+1. Download `rust-hero-0.1.0-pre.1-linux-x86_64.tar.gz`.
 2. Unpack and run it:
    ```sh
-   tar xf rust-hero-*-linux-x86_64.tar.gz
-   cd rust-hero-*-linux-x86_64
+   tar xf rust-hero-0.1.0-pre.1-linux-x86_64.tar.gz
+   cd rust-hero-0.1.0-pre.1-linux-x86_64
    ./rust-hero
    ```
 3. You need glibc 2.35 or newer (Ubuntu 22.04, Debian 12, SteamOS 3 or later) and the PipeWire, D-Bus, ALSA and Fontconfig libraries, which most desktop distros already have. Wii remotes use BlueZ.
