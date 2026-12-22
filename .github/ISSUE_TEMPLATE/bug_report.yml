@@ -116,7 +116,13 @@ body:
     attributes:
       label: Diagnostics file
       description: |
-        Save one with **Settings > Sound > Save diagnostics**. To include a sound test too, run the game with `--diagnose` as shown in the [README](https://github.com/martipops/rust-hero#reporting-bugs). Then drag the file into this box. It leaves out your name and folders, but please look it over before you attach it.
+        Save one with **Settings > Sound > Save diagnostics**. Drag the file into this box after checking it for personal information.
+
+        To include a sound test, close the game and run the command for your system from the unpacked game folder.
+
+        - **Windows (PowerShell)** `.\rust-hero.exe --diagnose`
+        - **macOS** `"./Rust Hero.app/Contents/MacOS/rust-hero" --diagnose`
+        - **Linux** `./rust-hero --diagnose`
 
         It's saved in:
         - **Windows:** `%APPDATA%\Rust Hero\diagnostics\`

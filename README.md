@@ -3,27 +3,12 @@
 </p>
 
 <p align="center">
-  <b>A guitar game built from scratch that plays your Clone Hero library, and does a bunch of things Clone Hero doesn't.</b>
+  <b>Play your Clone Hero songs, invite friends without hosting a server and download charts in the game.</b>
 </p>
 
 <p align="center">
   <a href="https://github.com/martipops/rust-hero/releases"><img alt="v0.1.0-pre.1" src="https://img.shields.io/badge/pre--release-v0.1.0--pre.1-b5532a"></a>
-  <img alt="Windows, macOS and Linux" src="https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux-6b6f73">
-  <a href="https://github.com/martipops/rust-hero/discussions"><img alt="Discussions" src="https://img.shields.io/github/discussions/martipops/rust-hero?color=6b6f73"></a>
 </p>
-
-<p align="center">
-  <a href="#download">Download</a> ·
-  <a href="#screenshots">Screenshots</a> ·
-  <a href="#main-features">Main features</a> ·
-  <a href="#rust-hero-vs-clone-hero">vs Clone Hero</a> ·
-  <a href="#faq">FAQ</a> ·
-  <a href="#reporting-bugs">Report a bug</a>
-</p>
-
-## Download
-
-This early test build supports five-fret parts only. Windows has had the least testing. [Bug reports](#reporting-bugs) are welcome.
 
 <table>
   <tr>
@@ -46,6 +31,54 @@ This early test build supports five-fret parts only. Windows has had the least t
     </td>
   </tr>
 </table>
+
+This early test build supports five-fret parts only. Windows has had the least testing. [Bug reports](#reporting-bugs) are welcome.
+
+[Install instructions](#installation) · [Compare with Clone Hero](#rust-hero-vs-clone-hero) · [FAQ](#faq) · [Discussions](https://github.com/martipops/rust-hero/discussions)
+
+## Screenshots
+
+<p align="center">
+  <img src=".github/assets/screenshots/02-streak-flames.png" alt="Fire on the frets during a long streak" width="100%">
+</p>
+
+<table>
+  <tr>
+    <td width="50%"><img src=".github/assets/screenshots/01-star-power.png" alt="A song in star power, with lightning across the frets"></td>
+    <td width="50%"><img src=".github/assets/screenshots/03-four-players.png" alt="Four players on one screen"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src=".github/assets/screenshots/04-main-menu.png" alt="The main menu"></td>
+    <td width="50%"><img src=".github/assets/screenshots/05-songs.png" alt="The song list with a song's details"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src=".github/assets/screenshots/07-browse-songs.png" alt="Browsing and downloading charts"></td>
+    <td width="50%"><img src=".github/assets/screenshots/06-results.png" alt="The results screen after a full combo"></td>
+  </tr>
+</table>
+
+<details>
+<summary>Online play</summary>
+
+<table>
+  <tr>
+    <td width="50%"><img src=".github/assets/screenshots/08-online-lobby.png" alt="An online lobby with room options"></td>
+    <td width="50%"><img src=".github/assets/screenshots/09-friends.png" alt="The friends list with an invite"></td>
+  </tr>
+</table>
+
+</details>
+
+<sub>The songs in these screenshots are public-domain classical pieces, and the player names, IDs and scores are made-up demo data.</sub>
+
+## Main features
+
+- **Play with friends.** See who’s online, invite them and vote on the next song.
+- **Missing a song? Your friend sends it.** Players in a lobby get the songs they don't have from each other.
+- **Get charts in the game.** Search Chorus Encore and download straight into your song list.
+- **Pair a Wii guitar** from the game on Linux and macOS.
+
+## Installation
 
 Check your download against [SHA256SUMS](https://github.com/martipops/rust-hero/releases/download/v0.1.0-pre.1/SHA256SUMS). Bring your own songs or download charts in the game.
 
@@ -89,57 +122,27 @@ Check your download against [SHA256SUMS](https://github.com/martipops/rust-hero/
 
 </details>
 
-## Screenshots
-
-<p align="center">
-  <img src=".github/assets/screenshots/02-streak-flames.png" alt="Fire on the frets during a long streak" width="100%">
-</p>
-
-<table>
-  <tr>
-    <td width="50%"><img src=".github/assets/screenshots/01-star-power.png" alt="A song in star power, with lightning across the frets"></td>
-    <td width="50%"><img src=".github/assets/screenshots/03-four-players.png" alt="Four players on one screen"></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src=".github/assets/screenshots/04-main-menu.png" alt="The main menu"></td>
-    <td width="50%"><img src=".github/assets/screenshots/05-songs.png" alt="The song list with a song's details"></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src=".github/assets/screenshots/07-browse-songs.png" alt="Browsing and downloading charts"></td>
-    <td width="50%"><img src=".github/assets/screenshots/06-results.png" alt="The results screen after a full combo"></td>
-  </tr>
-</table>
-
-<details>
-<summary>Online play</summary>
-
-<table>
-  <tr>
-    <td width="50%"><img src=".github/assets/screenshots/08-online-lobby.png" alt="An online lobby with room options"></td>
-    <td width="50%"><img src=".github/assets/screenshots/09-friends.png" alt="The friends list with an invite"></td>
-  </tr>
-</table>
-
-</details>
-
-<sub>The songs in these screenshots are public-domain classical pieces, and the player names, IDs and scores are made-up demo data.</sub>
-
-## Main features
-
-- **Play online without a server.** Add a friend, invite them and play. Nobody has to host a server or open a port.
-- **Missing a song? Your friend sends it.** Players in a lobby get the songs they don't have from each other.
-- **Get charts in the game.** Search Chorus Encore and download straight into your song list.
-- **Pair a Wii guitar in the game,** on Linux and Mac.
-
 ## Rust Hero vs Clone Hero
-
-Same songs, different game. This is what each one has today, and what's still coming to Rust Hero.
 
 ✅ has it · 🟡 planned or partly there · ❌ doesn't have it
 
 | | Rust Hero | Clone Hero |
 |---|:---:|:---:|
-| **Only in Rust Hero** | | |
+| Peer-to-peer online: no server to run, no port to open | ✅ | ❌ join a server or host one |
+| Search and download charts without leaving the game | ✅ | ❌ |
+| Pair a Wii guitar from inside the game, Mac included | ✅ | ❌ |
+| Friends list with online status and invites | ✅ | ❌ |
+| Players in a lobby send each other the songs they're missing | ✅ | ❌ |
+| Online lobby size | ✅ up to 32 peers | ✅ 4 players, plus spectators |
+| Drums | 🟡 not playable yet | ✅ |
+| Six-fret guitar and bass | 🟡 not playable yet | ✅ |
+| Practice with the music at any speed | 🟡 music at 100%, click track at other speeds | ✅ |
+
+<details>
+<summary><b>Full comparison</b></summary>
+
+| | Rust Hero | Clone Hero |
+|---|:---:|:---:|
 | Peer-to-peer online: no server to run, no port to open | ✅ | ❌ join a server or host one |
 | Search and download charts without leaving the game | ✅ | ❌ |
 | Pair a Wii guitar from inside the game, Mac included | ✅ | ❌ |
@@ -147,14 +150,12 @@ Same songs, different game. This is what each one has today, and what's still co
 | Players in a lobby send each other the songs they're missing | ✅ | ❌ |
 | Vote on the next song in a lobby, or have the pick rotate automatically | ✅ | ❌ |
 | Online lobby size | ✅ up to 32 peers | ✅ 4 players, plus spectators |
-| **Both** | | |
 | Five-fret guitar, bass, rhythm and keys | ✅ | ✅ |
 | `.chart`, `.mid` and `.sng` songs | ✅ | ✅ |
 | Local multiplayer on one screen | ✅ | ✅ |
 | Password lobbies and spectating | ✅ | ✅ |
 | Song speed, modifiers and setlists | ✅ | ✅ |
 | Calibration tool | ✅ | ✅ |
-| **Still coming to Rust Hero** | | |
 | Practice with the music at any speed | 🟡 music at 100%, click track at other speeds | ✅ |
 | Drums | 🟡 not playable yet | ✅ |
 | Six-fret guitar and bass | 🟡 not playable yet | ✅ |
@@ -166,9 +167,20 @@ Same songs, different game. This is what each one has today, and what's still co
 | Sync offset for a single song | 🟡 | ✅ |
 | Interface languages | 🟡 English only for now | ✅ |
 
+</details>
+
 <sub>Compared with Clone Hero v1.1, checked December 2026. Something wrong or out of date? <a href="https://github.com/martipops/rust-hero/issues">Open an issue</a> and it gets fixed.</sub>
 
 ## FAQ
+
+<details>
+<summary><b>Is it safe?</b></summary>
+
+martipops made Rust Hero. Windows may warn you because the game is unsigned, and macOS may block it because it hasn't been notarized. Download it from [Releases](https://github.com/martipops/rust-hero/releases) and compare the archive's SHA-256 hash with the matching entry in [SHA256SUMS](https://github.com/martipops/rust-hero/releases/download/v0.1.0-pre.1/SHA256SUMS). If they differ, don't run it.
+
+**Browse songs** connects to Chorus Encore and the sites hosting the charts. Online play connects you to other players directly or through a relay. Direct connections expose your IP address to those players. Turn on **Force relay only** before joining to keep it private from them.
+
+</details>
 
 <details>
 <summary><b>Is this Clone Hero?</b></summary>
@@ -267,22 +279,6 @@ Run **Guided Calibration** in **Settings > Calibration**. TVs and wireless headp
 1. Check the [open issues](https://github.com/martipops/rust-hero/issues) to see if someone already reported it.
 2. Save a diagnostics file from **Settings > Sound > Save diagnostics**. The file leaves out your name and folders.
 3. [Open a bug report](https://github.com/martipops/rust-hero/issues/new?template=bug_report.yml) and attach the file.
-
-To include a sound test in the file, close the game, open a terminal in the folder you unpacked the game into, and run the line for your system:
-
-| System | Command |
-|---|---|
-| Windows (PowerShell) | `.\rust-hero.exe --diagnose` |
-| macOS | `"./Rust Hero.app/Contents/MacOS/rust-hero" --diagnose` |
-| Linux | `./rust-hero --diagnose` |
-
-Diagnostics files are saved in:
-
-| System | Folder |
-|---|---|
-| Windows | `%APPDATA%\Rust Hero\diagnostics\` |
-| macOS | `~/Library/Application Support/Rust Hero/diagnostics/` |
-| Linux | `~/.config/rust-hero/diagnostics/` |
 
 Found a security problem? Please don't open an issue. See [SECURITY.md](SECURITY.md).
 
