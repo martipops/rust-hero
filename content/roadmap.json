@@ -1,0 +1,96 @@
+{
+  "updatedAt": "2026-12-23",
+  "items": [
+    {
+      "id": "p2p-multiplayer",
+      "title": "Peer-to-peer online play for up to 32 players",
+      "summary": "No server to host and no ports to open. Includes a friends list, lobby invites, song voting, password rooms, spectating, automatic missing-song sharing, and Force Relay Only to hide your IP.",
+      "category": "Online",
+      "status": "shipped",
+      "progress": 6,
+      "scale": 6,
+      "version": "v0.1.0-pre.1"
+    },
+    {
+      "id": "in-game-song-browser",
+      "title": "In-game song browser and Chorus Encore downloads",
+      "summary": "Search Chorus Encore without leaving the game, see which charts you already own, and download songs straight into your playable list.",
+      "category": "Songs",
+      "status": "shipped",
+      "progress": 6,
+      "scale": 6,
+      "version": "v0.1.0-pre.1"
+    },
+    {
+      "id": "controllers-wii-usb",
+      "title": "In-game Wii guitar pairing and USB guitar support",
+      "summary": "Pair Wii guitars from inside the game on Linux and macOS. Built-in profiles for Xbox 360, PS3, Rock Band, Riffmaster, CRKD, Santroller, and Raphnet guitars, plus a 15-second setup wizard for everything else.",
+      "category": "Controllers",
+      "status": "shipped",
+      "progress": 6,
+      "scale": 6,
+      "version": "v0.1.0-pre.1"
+    },
+    {
+      "id": "five-fret-clone-hero",
+      "title": "Five-fret gameplay and Clone Hero library support",
+      "summary": "Reads Clone Hero folders read-only (.chart, .mid, .sng with OGG, MP3, WAV, and Opus audio), with 4-player local split-screen, song speed, modifiers, favorites, setlists, and Guided Calibration.",
+      "category": "Gameplay",
+      "status": "shipped",
+      "progress": 6,
+      "scale": 6,
+      "version": "v0.1.0-pre.1"
+    },
+    {
+      "id": "windows-signing-hardware",
+      "title": "Windows testing, more hardware reports, and signed installers",
+      "summary": "Broader real-hardware testing across Windows builds and wireless guitar dongles, plus code signing and macOS notarization so first-time launch warnings go away.",
+      "category": "Platform",
+      "status": "in-progress",
+      "progress": 4,
+      "scale": 6,
+      "version": "v0.1.x"
+    },
+    {
+      "id": "practice-audio-varispeed",
+      "title": "Practice mode music playback at any speed",
+      "summary": "Play the actual song audio slowed down or sped up in Practice mode (early test builds play music at 100% and a click track at other speeds).",
+      "category": "Gameplay",
+      "status": "up-next",
+      "progress": 3,
+      "scale": 6,
+      "version": "v0.2.0"
+    },
+    {
+      "id": "drums-six-fret",
+      "title": "Drums and six-fret guitar support",
+      "summary": "Full drum chart support and six-fret guitar and bass modes alongside the existing five-fret instruments.",
+      "category": "Gameplay",
+      "status": "up-next",
+      "progress": 8,
+      "scale": 8,
+      "over6": true,
+      "version": "v0.2.0"
+    },
+    {
+      "id": "versus-leaderboards",
+      "title": "Versus mode, public lobby list, and global leaderboards",
+      "summary": "Head-to-head Versus matches, a public room browser, and optional online leaderboards.",
+      "category": "Online",
+      "status": "post-v1",
+      "progress": 1,
+      "scale": 6,
+      "version": "Planned"
+    },
+    {
+      "id": "starter-songs-video-i18n",
+      "title": "Starter songs, video backgrounds, per-song offset, and languages",
+      "summary": "Included starter charts, video stage backgrounds, per-song sync offsets, FLAC audio support, and translated menus.",
+      "category": "Songs",
+      "status": "post-v1",
+      "progress": 1,
+      "scale": 6,
+      "version": "Planned"
+    }
+  ]
+}

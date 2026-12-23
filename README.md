@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/martipops/rust-hero/releases"><img alt="v0.1.0-pre.2" src="https://img.shields.io/badge/pre--release-v0.1.0--pre.2-b5532a"></a>
+  <a href="https://github.com/martipops/rust-hero/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/martipops/rust-hero?include_prereleases&label=latest&color=b5532a"></a>
 </p>
 
 <table>
@@ -18,15 +18,15 @@
   </tr>
   <tr>
     <td align="center">
-      <a href="https://github.com/martipops/rust-hero/releases/download/v0.1.0-pre.2/rust-hero-0.1.0-pre.2-windows-x86_64.msi"><img alt="Download for Windows" src="https://img.shields.io/badge/Download-Windows-b5532a?style=for-the-badge"></a><br>
+      <a href="https://rusthero.net/download/windows"><img alt="Download for Windows" src="https://img.shields.io/badge/Download-Windows-b5532a?style=for-the-badge"></a><br>
       <sub>Windows 10 or 11, 64-bit</sub>
     </td>
     <td align="center">
-      <a href="https://github.com/martipops/rust-hero/releases/download/v0.1.0-pre.2/rust-hero-0.1.0-pre.2-macos-universal.dmg"><img alt="Download for macOS" src="https://img.shields.io/badge/Download-macOS-b5532a?style=for-the-badge"></a><br>
+      <a href="https://rusthero.net/download/macos"><img alt="Download for macOS" src="https://img.shields.io/badge/Download-macOS-b5532a?style=for-the-badge"></a><br>
       <sub>macOS 11 or newer, Apple Silicon and Intel</sub>
     </td>
     <td align="center">
-      <a href="https://github.com/martipops/rust-hero/releases/download/v0.1.0-pre.2/rust-hero-0.1.0-pre.2-linux-x86_64.AppImage"><img alt="Download for Linux" src="https://img.shields.io/badge/Download-Linux-b5532a?style=for-the-badge"></a><br>
+      <a href="https://rusthero.net/download/linux"><img alt="Download for Linux" src="https://img.shields.io/badge/Download-Linux-b5532a?style=for-the-badge"></a><br>
       <sub>64-bit, glibc 2.35 or newer</sub>
     </td>
   </tr>
@@ -34,7 +34,7 @@
 
 This early test build supports five-fret parts only. Windows has had the least testing. [Bug reports](#reporting-bugs) are welcome.
 
-[Install instructions](#installation) · [Compare with Clone Hero](#rust-hero-vs-clone-hero) · [FAQ](#faq) · [Discussions](https://github.com/martipops/rust-hero/discussions)
+[Website](https://rusthero.net) · [Install instructions](#installation) · [Compare with Clone Hero](#rust-hero-vs-clone-hero) · [FAQ](#faq) · [Discussions](https://github.com/martipops/rust-hero/discussions)
 
 ## Screenshots
 
@@ -80,23 +80,23 @@ This early test build supports five-fret parts only. Windows has had the least t
 
 ## Installation
 
-Check your download against [SHA256SUMS](https://github.com/martipops/rust-hero/releases/download/v0.1.0-pre.2/SHA256SUMS). Bring your own songs or download charts in the game.
+Check your download against `SHA256SUMS` on the [Releases page](https://github.com/martipops/rust-hero/releases) (or [rusthero.net/releases](https://rusthero.net/releases)). Bring your own songs or download charts in the game.
 
 <details>
 <summary><b>Installing on Windows</b></summary>
 
-1. Download `rust-hero-0.1.0-pre.2-windows-x86_64.msi` and open it. It installs for your account only and needs no admin rights.
+1. Download the Windows installer (`.msi`) and open it. It installs for your account only and needs no admin rights.
 2. The game isn't signed yet, so Windows SmartScreen may warn you. Click **More info**, then **Run anyway**.
 3. Open **Rust Hero** from the Start menu.
 
-Rather not install it? Download [the ZIP](https://github.com/martipops/rust-hero/releases/download/v0.1.0-pre.2/rust-hero-0.1.0-pre.2-windows-x86_64.zip), extract it and run `rust-hero.exe`.
+Rather not install it? Download the portable `.zip` from [Releases](https://github.com/martipops/rust-hero/releases), extract it and run `rust-hero.exe`.
 
 </details>
 
 <details>
 <summary><b>Installing on macOS</b></summary>
 
-1. Download `rust-hero-0.1.0-pre.2-macos-universal.dmg`, open it and drag **Rust Hero** to **Applications**.
+1. Download the macOS disk image (`.dmg`), open it and drag **Rust Hero** to **Applications**.
 2. Open it from Applications. The game isn't notarized yet, so macOS blocks it the first time.
 3. Go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway** beside Rust Hero.
 
@@ -110,14 +110,14 @@ xattr -dr com.apple.quarantine "/Applications/Rust Hero.app"
 <details>
 <summary><b>Installing on Linux</b></summary>
 
-1. Download `rust-hero-0.1.0-pre.2-linux-x86_64.AppImage`.
+1. Download the Linux AppImage (`.AppImage`).
 2. Make it executable and run it:
    ```sh
-   chmod +x rust-hero-0.1.0-pre.2-linux-x86_64.AppImage
-   ./rust-hero-0.1.0-pre.2-linux-x86_64.AppImage
+   chmod +x rust-hero-*-linux-x86_64.AppImage
+   ./rust-hero-*-linux-x86_64.AppImage
    ```
 3. You need glibc 2.35 or newer (Ubuntu 22.04, Debian 12, SteamOS 3 or later) and the PipeWire, D-Bus, ALSA and Fontconfig libraries, which most desktop distros already have. Wii remotes use BlueZ.
-4. Want a plain folder instead? Download [the tar.gz](https://github.com/martipops/rust-hero/releases/download/v0.1.0-pre.2/rust-hero-0.1.0-pre.2-linux-x86_64.tar.gz) and unpack it. Copy its `share` folder into `~/.local/share/` to add Rust Hero to your app menu:
+4. Want a plain folder instead? Download the `.tar.gz` archive from [Releases](https://github.com/martipops/rust-hero/releases) and unpack it. Copy its `share` folder into `~/.local/share/` to add Rust Hero to your app menu:
    ```sh
    cp -r share/. ~/.local/share/
    ```
@@ -178,7 +178,7 @@ xattr -dr com.apple.quarantine "/Applications/Rust Hero.app"
 <details>
 <summary><b>Is it safe?</b></summary>
 
-martipops made Rust Hero. Windows may warn you because the game is unsigned, and macOS may block it because it hasn't been notarized. Download it from [Releases](https://github.com/martipops/rust-hero/releases) and compare the file's SHA-256 hash with the matching entry in [SHA256SUMS](https://github.com/martipops/rust-hero/releases/download/v0.1.0-pre.2/SHA256SUMS). If they differ, don't run it.
+martipops made Rust Hero. Windows may warn you because the game is unsigned, and macOS may block it because it hasn't been notarized. Download it from [Releases](https://github.com/martipops/rust-hero/releases) (or [rusthero.net](https://rusthero.net/releases)) and compare the file's SHA-256 hash with the matching entry in `SHA256SUMS` for that release. If they differ, don't run it.
 
 **Browse songs** connects to Chorus Encore and the sites hosting the charts. Online play connects you to other players directly or through a relay. Direct connections expose your IP address to those players. Turn on **Force relay only** before joining to keep it private from them.
 

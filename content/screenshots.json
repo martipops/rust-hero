@@ -1,0 +1,77 @@
+{
+  "updatedAt": "2026-12-23",
+  "items": [
+    {
+      "file": "02-streak-flames.png",
+      "title": "Streak flames",
+      "alt": "Fire on the frets during a long streak in Rust Hero",
+      "version": "v0.1.0-pre.2",
+      "order": 1,
+      "slot": "gallery"
+    },
+    {
+      "file": "01-star-power.png",
+      "title": "Star Power",
+      "alt": "Star Power lightning arcing across all five frets",
+      "version": "v0.1.0-pre.2",
+      "order": 2,
+      "slot": "gallery"
+    },
+    {
+      "file": "03-four-players.png",
+      "title": "4-player local",
+      "alt": "Four players playing together on one screen in Rust Hero",
+      "version": "v0.1.0-pre.2",
+      "order": 3,
+      "slot": "gallery"
+    },
+    {
+      "file": "05-songs.png",
+      "title": "Song list",
+      "alt": "Song list with song details and difficulty ratings",
+      "version": "v0.1.0-pre.2",
+      "order": 4,
+      "slot": "gallery"
+    },
+    {
+      "file": "06-results.png",
+      "title": "Results",
+      "alt": "Results screen after a full combo in Rust Hero",
+      "version": "v0.1.0-pre.2",
+      "order": 5,
+      "slot": "gallery"
+    },
+    {
+      "file": "08-online-lobby.png",
+      "title": "Online lobby",
+      "alt": "Rust Hero online lobby with room options and song voting",
+      "version": "v0.1.0-pre.2",
+      "order": 6,
+      "slot": "online"
+    },
+    {
+      "file": "07-browse-songs.png",
+      "title": "Browse songs",
+      "alt": "Searching Chorus Encore and downloading charts inside Rust Hero",
+      "version": "v0.1.0-pre.2",
+      "order": 7,
+      "slot": "browse"
+    },
+    {
+      "file": "09-friends.png",
+      "title": "Friends list",
+      "alt": "Friends list with online status and lobby invites",
+      "version": "v0.1.0-pre.2",
+      "order": 8,
+      "slot": "extra"
+    },
+    {
+      "file": "04-main-menu.png",
+      "title": "Main menu",
+      "alt": "Rust Hero main menu with live 3D steel logo",
+      "version": "v0.1.0-pre.2",
+      "order": 9,
+      "slot": "extra"
+    }
+  ]
+}
