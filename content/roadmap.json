@@ -34,7 +34,7 @@
     {
       "id": "five-fret-clone-hero",
       "title": "Five-fret gameplay and Clone Hero library support",
-      "summary": "Reads Clone Hero folders read-only (.chart, .mid, .sng with OGG, MP3, WAV, and Opus audio), with 4-player local split-screen, song speed, modifiers, favorites, setlists, and Guided Calibration.",
+      "summary": "Plays your Clone Hero folders without changing your songs (.chart, .mid, .sng with OGG, MP3, WAV, and Opus audio), with 4-player local split-screen, song speed, modifiers, favorites, setlists, and Guided Calibration.",
       "category": "Gameplay",
       "status": "shipped",
       "progress": 6,
@@ -43,8 +43,8 @@
     },
     {
       "id": "windows-signing-hardware",
-      "title": "Windows testing, more hardware reports, and signed installers",
-      "summary": "Broader real-hardware testing across Windows builds and wireless guitar dongles, plus code signing and macOS notarization so first-time launch warnings go away.",
+      "title": "Windows testing and more hardware reports",
+      "summary": "Broader real-hardware testing across Windows builds and wireless guitar dongles.",
       "category": "Platform",
       "status": "in-progress",
       "progress": 4,
