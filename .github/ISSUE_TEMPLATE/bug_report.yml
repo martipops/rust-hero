@@ -14,8 +14,7 @@ body:
     id: version
     attributes:
       label: Rust Hero version
-      description: The version from the release you downloaded, e.g. 0.1.0.
-      placeholder: "0.1.0"
+      description: It's in the name of the file you downloaded. Please include the part after the dash, like -pre.2.
     validations:
       required: true
 
@@ -118,11 +117,13 @@ body:
       description: |
         Save one with **Settings > Sound > Save diagnostics**. Drag the file into this box after checking it for personal information.
 
-        To include a sound test, close the game and run the command for your system from the unpacked game folder.
+        To include a sound test, close the game and run the command for your system.
 
-        - **Windows (PowerShell)** `.\rust-hero.exe --diagnose`
-        - **macOS** `"./Rust Hero.app/Contents/MacOS/rust-hero" --diagnose`
-        - **Linux** `./rust-hero --diagnose`
+        - **Windows (PowerShell)** `& "$env:LOCALAPPDATA\Rust Hero\rust-hero.exe" --diagnose`
+        - **macOS** `"/Applications/Rust Hero.app/Contents/MacOS/rust-hero" --diagnose`
+        - **Linux** `./rust-hero-*-linux-x86_64.AppImage --diagnose`, in the folder you downloaded it to
+
+        From the `.zip` or `.tar.gz`, run `rust-hero --diagnose` in the unpacked folder instead.
 
         It's saved in:
         - **Windows:** `%APPDATA%\Rust Hero\diagnostics\`

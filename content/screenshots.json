@@ -44,7 +44,7 @@
     {
       "file": "08-online-lobby.png",
       "title": "Online lobby",
-      "alt": "Rust Hero online lobby with room options and song voting",
+      "alt": "Rust Hero online lobby with its options and song voting",
       "version": "v0.1.0-pre.2",
       "order": 6,
       "slot": "online"

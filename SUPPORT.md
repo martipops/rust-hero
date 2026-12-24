@@ -12,6 +12,8 @@ Before you ask, check the [FAQ](README.md#faq) and search the existing issues an
 
 ## Quick fixes
 
+If the game runs badly, set **Settings > Video > Graphics** to **Performance**.
+
 If notes and music feel out of sync, run **Guided Calibration** in **Settings > Calibration**.
 
 If songs don't show up, add their folder under **Settings > Songs**. Each song needs a `notes.chart` or `notes.mid` with its audio, or a single `.sng` file.
@@ -23,4 +25,4 @@ If a Wii remote won't connect:
 
 If a USB guitar has its buttons mixed up, open it under **Controllers** and run **Guided Setup**.
 
-If macOS says the game is damaged or can't be opened, follow the macOS steps in the [download section](README.md#download).
+If macOS says the game is damaged or can't be opened, follow the macOS steps under [Installation](README.md#installation).

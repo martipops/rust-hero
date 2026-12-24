@@ -77,7 +77,7 @@ body:
     id: version
     attributes:
       label: Rust Hero version
-      placeholder: "0.1.0"
+      description: It's in the name of the file you downloaded. Please include the part after the dash, like -pre.2.
     validations:
       required: true
 

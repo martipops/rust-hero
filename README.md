@@ -62,7 +62,7 @@ This early test build supports five-fret parts only. Windows has had the least t
 
 <table>
   <tr>
-    <td width="50%"><img src=".github/assets/screenshots/08-online-lobby.png" alt="An online lobby with room options"></td>
+    <td width="50%"><img src=".github/assets/screenshots/08-online-lobby.png" alt="An online lobby with its options"></td>
     <td width="50%"><img src=".github/assets/screenshots/09-friends.png" alt="The friends list with an invite"></td>
   </tr>
 </table>
@@ -135,7 +135,7 @@ xattr -dr com.apple.quarantine "/Applications/Rust Hero.app"
 | Pair a Wii guitar from inside the game, Mac included | ✅ | ❌ |
 | Friends list with online status and invites | ✅ | ❌ |
 | Players in a lobby send each other the songs they're missing | ✅ | ❌ |
-| Online lobby size | ✅ up to 32 peers | ✅ 4 players, plus spectators |
+| Online lobby size | ✅ up to 32 players | ✅ 4 players, plus spectators |
 | Drums | 🟡 not playable yet | ✅ |
 | Six-fret guitar and bass | 🟡 not playable yet | ✅ |
 | Practice with the music at any speed | 🟡 music at 100%, click track at other speeds | ✅ |
@@ -151,7 +151,7 @@ xattr -dr com.apple.quarantine "/Applications/Rust Hero.app"
 | Friends list with online status and invites | ✅ | ❌ |
 | Players in a lobby send each other the songs they're missing | ✅ | ❌ |
 | Vote on the next song in a lobby, or have the pick rotate automatically | ✅ | ❌ |
-| Online lobby size | ✅ up to 32 peers | ✅ 4 players, plus spectators |
+| Online lobby size | ✅ up to 32 players | ✅ 4 players, plus spectators |
 | Five-fret guitar, bass, rhythm and keys | ✅ | ✅ |
 | `.chart`, `.mid` and `.sng` songs | ✅ | ✅ |
 | Local multiplayer on one screen | ✅ | ✅ |
@@ -265,7 +265,7 @@ Not yet. Rust Hero is closed source for its first releases, so there's no code h
 | Graphics | A GPU with Vulkan, Metal or DirectX 12 |
 | Input | A guitar controller, or the keyboard |
 
-On an older or integrated GPU, set **Graphics** to **Performance**. It hasn't been tested on a wide range of machines yet, so if it runs badly on yours, a [bug report](https://github.com/martipops/rust-hero/issues/new?template=bug_report.yml) with your diagnostics file helps.
+On an older or integrated GPU, set **Settings > Video > Graphics** to **Performance**. It hasn't been tested on a wide range of machines yet, so if it runs badly on yours, a [bug report](https://github.com/martipops/rust-hero/issues/new?template=bug_report.yml) with your diagnostics file helps.
 
 </details>
 
