@@ -4,7 +4,7 @@
     {
       "id": "p2p-multiplayer",
       "title": "Peer-to-peer online play for up to 32 players",
-      "summary": "No server to host and no ports to open. Includes a friends list, lobby invites, song voting, password rooms, spectating, automatic missing-song sharing, and Force Relay Only to hide your IP.",
+      "summary": "No server to host and no ports to open. Includes a friends list, lobby invites, song voting, password lobbies, spectating, automatic missing-song sharing, and a setting that hides your IP address.",
       "category": "Online",
       "status": "shipped",
       "progress": 6,

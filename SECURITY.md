@@ -16,7 +16,7 @@ Only the maintainer can see these reports. You'll get a reply when it has been l
 
 Things we especially want to hear about:
 
-- Online play: anything that lets another player crash your game, run code, read or write files outside the game's folders, learn your IP address in a lobby you joined with **Force relay only** turned on, or join a password lobby without the password.
+- Online play: anything that lets another player crash your game, run code, read or write files outside the game's folders, learn your IP address in a lobby you joined with **Hide my IP address** turned on, or join a password lobby without the password.
 - Song downloads and song sharing in lobbies: files written outside the download folder, or files that break the game when loaded.
 - Song files, packs and settings files that can make the game run code or touch files it shouldn't.
 - Diagnostics files that leak personal information they're meant to leave out.

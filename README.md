@@ -113,7 +113,7 @@ If Clone Hero is installed, Rust Hero finds its songs by itself. You can also do
 
 martipops made Rust Hero. Windows may warn you because the game is unsigned, and macOS may block it because it hasn't been notarized. Download it from [Releases](https://github.com/martipops/rust-hero/releases) (or [rusthero.net](https://rusthero.net/releases)) and compare the file's SHA-256 hash with the matching entry in `SHA256SUMS` for that release. If they differ, don't run it.
 
-**Browse songs** connects to Chorus Encore and the sites hosting the charts. Online play connects you to other players directly or through a relay. Direct connections expose your IP address to those players. Turn on **Force relay only** before joining to keep it private from them.
+**Browse songs** connects to Chorus Encore and the sites hosting the charts. Online play connects you to other players directly or through a relay. Direct connections expose your IP address to those players. Turn on **Hide my IP address** before joining to keep it private from them.
 
 </details>
 
