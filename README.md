@@ -34,7 +34,7 @@
 
 This early test build supports five-fret parts only. Windows has had the least testing. [Bug reports](#reporting-bugs) are welcome.
 
-[Website](https://rusthero.net) · [Install instructions](#installation) · [Compare with Clone Hero](#rust-hero-vs-clone-hero) · [FAQ](#faq) · [Discussions](https://github.com/martipops/rust-hero/discussions)
+[Website](https://rusthero.net) · [Manual](https://rusthero.net/docs) · [Compare with Clone Hero](#rust-hero-vs-clone-hero) · [Is it safe?](#faq) · [Discussions](https://github.com/martipops/rust-hero/discussions)
 
 ## Screenshots
 
@@ -80,49 +80,11 @@ This early test build supports five-fret parts only. Windows has had the least t
 
 ## Installation
 
-Check your download against `SHA256SUMS` on the [Releases page](https://github.com/martipops/rust-hero/releases) (or [rusthero.net/releases](https://rusthero.net/releases)). Bring your own songs or download charts in the game.
+Pick your system at the top and open the download. The game isn't signed yet, so Windows and macOS warn you the first time.
 
-<details>
-<summary><b>Installing on Windows</b></summary>
+Steps for [Windows](https://rusthero.net/docs/getting-started#installing-on-windows), [macOS](https://rusthero.net/docs/getting-started#installing-on-macos) and [Linux](https://rusthero.net/docs/getting-started#installing-on-linux), and [what you need to run it](https://rusthero.net/docs/getting-started#system-requirements).
 
-1. Download the Windows installer (`.msi`) and open it. It installs for your account only and needs no admin rights.
-2. The game isn't signed yet, so Windows SmartScreen may warn you. Click **More info**, then **Run anyway**.
-3. Open **Rust Hero** from the Start menu.
-
-Rather not install it? Download the portable `.zip` from [Releases](https://github.com/martipops/rust-hero/releases), extract it and run `rust-hero.exe`.
-
-</details>
-
-<details>
-<summary><b>Installing on macOS</b></summary>
-
-1. Download the macOS disk image (`.dmg`), open it and drag **Rust Hero** to **Applications**.
-2. Open it from Applications. The game isn't notarized yet, so macOS blocks it the first time.
-3. Go to **System Settings > Privacy & Security**, scroll down and click **Open Anyway** beside Rust Hero.
-
-You can also remove the block in Terminal:
-```sh
-xattr -dr com.apple.quarantine "/Applications/Rust Hero.app"
-```
-
-</details>
-
-<details>
-<summary><b>Installing on Linux</b></summary>
-
-1. Download the Linux AppImage (`.AppImage`).
-2. Make it executable and run it:
-   ```sh
-   chmod +x rust-hero-*-linux-x86_64.AppImage
-   ./rust-hero-*-linux-x86_64.AppImage
-   ```
-3. You need glibc 2.35 or newer (Ubuntu 22.04, Debian 12, SteamOS 3 or later) and the PipeWire, D-Bus, ALSA and Fontconfig libraries, which most desktop distros already have. Wii remotes use BlueZ.
-4. Want a plain folder instead? Download the `.tar.gz` archive from [Releases](https://github.com/martipops/rust-hero/releases) and unpack it. Copy its `share` folder into `~/.local/share/` to add Rust Hero to your app menu:
-   ```sh
-   cp -r share/. ~/.local/share/
-   ```
-
-</details>
+If Clone Hero is installed, Rust Hero finds its songs by itself. You can also download charts in the game.
 
 ## Rust Hero vs Clone Hero
 
@@ -140,36 +102,7 @@ xattr -dr com.apple.quarantine "/Applications/Rust Hero.app"
 | Six-fret guitar and bass | 🟡 not playable yet | ✅ |
 | Practice with the music at any speed | 🟡 music at 100%, click track at other speeds | ✅ |
 
-<details>
-<summary><b>Full comparison</b></summary>
-
-| | Rust Hero | Clone Hero |
-|---|:---:|:---:|
-| Peer-to-peer online: no server to run, no port to open | ✅ | ❌ join a server or host one |
-| Search and download charts without leaving the game | ✅ | ❌ |
-| Pair a Wii guitar from inside the game, Mac included | ✅ | ❌ |
-| Friends list with online status and invites | ✅ | ❌ |
-| Players in a lobby send each other the songs they're missing | ✅ | ❌ |
-| Vote on the next song in a lobby, or have the pick rotate automatically | ✅ | ❌ |
-| Online lobby size | ✅ up to 32 players | ✅ 4 players, plus spectators |
-| Five-fret guitar, bass, rhythm and keys | ✅ | ✅ |
-| `.chart`, `.mid` and `.sng` songs | ✅ | ✅ |
-| Local multiplayer on one screen | ✅ | ✅ |
-| Password lobbies and spectating | ✅ | ✅ |
-| Song speed, modifiers and setlists | ✅ | ✅ |
-| Calibration tool | ✅ | ✅ |
-| Practice with the music at any speed | 🟡 music at 100%, click track at other speeds | ✅ |
-| Drums | 🟡 not playable yet | ✅ |
-| Six-fret guitar and bass | 🟡 not playable yet | ✅ |
-| Versus mode | 🟡 | ✅ |
-| Global leaderboards | 🟡 | ✅ |
-| Public server list | 🟡 | ✅ |
-| Songs included with the game | 🟡 | ✅ |
-| Video backgrounds | 🟡 | ✅ |
-| Sync offset for a single song | 🟡 | ✅ |
-| Interface languages | 🟡 English only for now | ✅ |
-
-</details>
+[Full comparison](https://rusthero.net/docs/faq#rust-hero-vs-clone-hero)
 
 <sub>Compared with Clone Hero v1.1, checked December 2026. Something wrong or out of date? <a href="https://github.com/martipops/rust-hero/issues">Open an issue</a> and it gets fixed.</sub>
 
@@ -192,55 +125,6 @@ No. Rust Hero is its own game, written from scratch. It reads the same song form
 </details>
 
 <details>
-<summary><b>Can I use my Clone Hero songs?</b></summary>
-
-Yes. If Clone Hero is installed, Rust Hero finds its song folders by itself. You can add any other folder under **Settings > Songs**. It plays song folders with a `notes.chart` or `notes.mid`, and `.sng` files. Audio can be OGG, MP3, WAV or Opus. FLAC isn't supported yet.
-
-Need songs? **Browse songs** on the main menu searches the Chorus Encore library and downloads charts straight into your list.
-
-</details>
-
-<details>
-<summary><b>Will it mess with my Clone Hero folders or scores?</b></summary>
-
-No. Rust Hero only reads Clone Hero's song folders, unless you choose one for your downloads under **Settings > Songs**. Then it adds new songs there and never changes what's already in it. Its settings, profiles, scores and song list live in their own folder.
-
-</details>
-
-<details>
-<summary><b>Do my controllers work?</b></summary>
-
-| Controller | Status |
-|---|---|
-| Wii guitars, through a Wii remote | Supported, see the next question |
-| Xbox 360 guitars, wired or with the wireless receiver | Built in |
-| PS3 Guitar Hero dongles | Built in |
-| Rock Band Stratocasters (Xbox 360, PS3, Wii) | Built in |
-| PDP Riffmaster, CRKD guitars, Santroller, Raphnet Wii-to-USB | Built in |
-| Any other USB or Bluetooth guitar or gamepad | Map it in about 15 seconds with **Guided Setup** on its page under **Controllers** |
-| Keyboard and mouse | Supported, and you can change the keys |
-
-Not every guitar on this list has been tried on real hardware yet. If yours acts up or isn't listed, [send a controller report](https://github.com/martipops/rust-hero/issues/new?template=controller_support.yml). Telling us it works fine helps too.
-
-</details>
-
-<details>
-<summary><b>How do I connect a Wii guitar?</b></summary>
-
-- **Linux:** in any menu, hold **1** and **2** on the remote until the lights flash. Don't pair it in your Bluetooth settings first.
-- **macOS:** open **Controllers**, turn on **Pair a Wii remote**, then press the red **SYNC** button under the battery cover. Allow Bluetooth if macOS asks. You only do this once. After that, any button on the remote connects it. Holding 1 and 2 doesn't work on a Mac.
-- **Windows:** pair the remote with Windows first, then press **A** on it. This hasn't been tried with a real remote yet.
-
-</details>
-
-<details>
-<summary><b>Do I need a server or an account to play online?</b></summary>
-
-No. Online play is peer to peer: no server to host, no account to make. Players connect to each other directly when they can, and through a relay when they can't. To keep your IP address hidden from other players, turn on **Force relay only** before you join a lobby. It takes effect from the next lobby you join, not the one you're already in. You can add friends, invite them, find games on your network, or share a join ticket.
-
-</details>
-
-<details>
 <summary><b>Is it free?</b></summary>
 
 Yes. It's free to download, forever. It will never be a paid game.
@@ -254,27 +138,7 @@ Not yet. Rust Hero is closed source for its first releases, so there's no code h
 
 </details>
 
-<details>
-<summary><b>What do I need to run it?</b></summary>
-
-| | Minimum |
-|---|---|
-| Windows | Windows 10 or 11, 64-bit, a CPU with SSE4.1 |
-| macOS | macOS 11 Big Sur or newer, Apple Silicon or Intel |
-| Linux | 64-bit, glibc 2.35 or newer (Ubuntu 22.04, Debian 12, SteamOS 3 or later), PipeWire, X11 or Wayland |
-| Graphics | A GPU with Vulkan, Metal or DirectX 12 |
-| Input | A guitar controller, or the keyboard |
-
-On an older or integrated GPU, set **Settings > Video > Graphics** to **Performance**. It hasn't been tested on a wide range of machines yet, so if it runs badly on yours, a [bug report](https://github.com/martipops/rust-hero/issues/new?template=bug_report.yml) with your diagnostics file helps.
-
-</details>
-
-<details>
-<summary><b>My notes and music feel out of sync.</b></summary>
-
-Run **Guided Calibration** in **Settings > Calibration**. TVs and wireless headphones add delay, and calibrating takes it back out. You can also fine-tune it from the pause menu mid-song.
-
-</details>
+More in the manual: [connecting your guitar](https://rusthero.net/docs/controllers), [playing online](https://rusthero.net/docs/online-multiplayer), [notes and music out of sync](https://rusthero.net/docs/calibration-and-audio) and [all questions](https://rusthero.net/docs/faq).
 
 ## Reporting bugs
 

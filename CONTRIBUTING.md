@@ -28,7 +28,7 @@ One bug per issue, please. It keeps things easy to track and close.
 
 ## Controller reports
 
-If your guitar isn't recognised, has buttons mixed up, or its whammy or tilt acts strangely, [open a controller report](https://github.com/martipops/rust-hero/issues/new?template=controller_support.yml). Tell us the exact model, how it's connected (USB, wireless dongle, Bluetooth or a Wii remote) and what you see on the device page under **Controllers**.
+If your guitar isn't recognized, has buttons mixed up, or its whammy or tilt acts strangely, [open a controller report](https://github.com/martipops/rust-hero/issues/new?template=controller_support.yml). Tell us the exact model, how it's connected (USB, wireless dongle, Bluetooth or a Wii remote) and what you see on the device page under **Controllers**.
 
 Reports that a guitar works fine are welcome too. Many of the built-in layouts haven't been tried on real hardware yet.
 
@@ -36,7 +36,7 @@ Reports that a guitar works fine are welcome too. Many of the built-in layouts h
 
 Start bigger ideas in [Discussions > Ideas](https://github.com/martipops/rust-hero/discussions) so others can weigh in. For a small, clear request, use the [feature request form](https://github.com/martipops/rust-hero/issues/new?template=feature_request.yml).
 
-Check the [comparison table](README.md#rust-hero-vs-clone-hero) and search first, since a lot is already planned. An open request doesn't mean it will be built, and nothing has a date.
+Check the [comparison table](https://rusthero.net/docs/faq#rust-hero-vs-clone-hero) and search first, since a lot is already planned. An open request doesn't mean it will be built, and nothing has a date.
 
 ## Discussions etiquette
 

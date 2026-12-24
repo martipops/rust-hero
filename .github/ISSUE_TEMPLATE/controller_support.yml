@@ -1,5 +1,5 @@
 name: Controller report
-description: A guitar or controller isn't recognised, has buttons mixed up, or works fine and you want to say so.
+description: A guitar or controller isn't recognized, has buttons mixed up, or works fine and you want to say so.
 title: "[Controller]: "
 labels: ["controller", "needs-triage"]
 body:
@@ -8,7 +8,7 @@ body:
       value: |
         Thanks! Controller reports help us add built-in layouts so guitars work without any setup.
 
-        If your guitar isn't recognised, open it under **Controllers** and try **Guided Setup** first, then tell us how it went.
+        If your guitar isn't recognized, open it under **Controllers** and try **Guided Setup** first, then tell us how it went.
 
   - type: dropdown
     id: report-type

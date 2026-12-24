@@ -8,7 +8,7 @@
 | Get a guitar working | [Controller report](https://github.com/martipops/rust-hero/issues/new?template=controller_support.yml) |
 | Report a security problem | [Security policy](SECURITY.md) |
 
-Before you ask, check the [FAQ](README.md#faq) and search the existing issues and discussions.
+Before you ask, check the [manual](https://rusthero.net/docs) and search the existing issues and discussions.
 
 ## Quick fixes
 
@@ -25,4 +25,4 @@ If a Wii remote won't connect:
 
 If a USB guitar has its buttons mixed up, open it under **Controllers** and run **Guided Setup**.
 
-If macOS says the game is damaged or can't be opened, follow the macOS steps under [Installation](README.md#installation).
+If macOS says the game is damaged or can't be opened, follow the macOS steps under [Installing on macOS](https://rusthero.net/docs/getting-started#installing-on-macos).
