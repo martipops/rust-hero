@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "items": [
     {
       "id": "p2p-multiplayer",
@@ -34,7 +34,7 @@
     {
       "id": "five-fret-clone-hero",
       "title": "Five-fret gameplay and Clone Hero library support",
-      "summary": "Plays your Clone Hero folders without changing your songs (.chart, .mid, .sng with OGG, MP3, WAV, and Opus audio), with 4-player local split-screen, song speed, modifiers, favorites, setlists, and Guided Calibration.",
+      "summary": "Plays your Clone Hero folders without changing your songs (.chart, .mid, .sng with OGG, MP3, WAV, Opus, and FLAC audio), with 4-player local split-screen, song speed, modifiers, favorites, setlists, and Guided Calibration.",
       "category": "Gameplay",
       "status": "shipped",
       "progress": 6,
@@ -54,12 +54,12 @@
     {
       "id": "practice-audio-varispeed",
       "title": "Practice mode music playback at any speed",
-      "summary": "Play the actual song audio slowed down or sped up in Practice mode (early test builds play music at 100% and a click track at other speeds).",
+      "summary": "Slow a song down or speed it up in Practice, from 25% to 200%, at its own pitch.",
       "category": "Gameplay",
-      "status": "up-next",
-      "progress": 3,
+      "status": "shipped",
+      "progress": 6,
       "scale": 6,
-      "version": "v0.2.0"
+      "version": "v0.1.0-pre.3"
     },
     {
       "id": "drums-six-fret",
@@ -85,7 +85,7 @@
     {
       "id": "starter-songs-video-i18n",
       "title": "Starter songs, video backgrounds, per-song offset, and languages",
-      "summary": "Included starter charts, video stage backgrounds, per-song sync offsets, FLAC audio support, and translated menus.",
+      "summary": "Included starter charts, video stage backgrounds, per-song sync offsets, and translated menus.",
       "category": "Songs",
       "status": "post-v1",
       "progress": 1,

@@ -100,7 +100,7 @@ If Clone Hero is installed, Rust Hero finds its songs by itself. You can also do
 | Online lobby size | ✅ up to 32 players | ✅ 4 players, plus spectators |
 | Drums | 🟡 not playable yet | ✅ |
 | Six-fret guitar and bass | 🟡 not playable yet | ✅ |
-| Practice with the music at any speed | 🟡 music at 100%, click track at other speeds | ✅ |
+| Practice with the music at any speed | ✅ 25% to 200%, at its own pitch | ✅ |
 
 [Full comparison](https://rusthero.net/docs/faq#rust-hero-vs-clone-hero)
 

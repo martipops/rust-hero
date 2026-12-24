@@ -77,7 +77,7 @@ body:
     id: version
     attributes:
       label: Rust Hero version
-      description: It's in the name of the file you downloaded. Please include the part after the dash, like -pre.2.
+      description: It's in the game under Settings > About, and in the name of the file you downloaded. Please include the part after the dash, like -pre.3.
     validations:
       required: true
 
