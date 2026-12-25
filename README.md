@@ -69,7 +69,7 @@ This early test build supports five-fret parts only. Windows has had the least t
 
 </details>
 
-<sub>The songs in these screenshots are public-domain classical pieces, and the player names, IDs and scores are made-up demo data.</sub>
+<sub>The songs in these screenshots are our own test songs and public-domain classical pieces, and the player names, IDs and scores are made-up demo data.</sub>
 
 ## Main features
 
