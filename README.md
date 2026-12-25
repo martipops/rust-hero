@@ -32,7 +32,7 @@
   </tr>
 </table>
 
-This early test build supports five-fret parts only. Windows has had the least testing. On a real Windows PC, we've only started the current version and run it without a window so far. We've tried its window and the installer only in Wine, which runs Windows programs on Linux. [Bug reports](#reporting-bugs) are welcome.
+This early test build supports five-fret parts only. Windows has had the least testing. An earlier version has been installed and played in full screen on a real Windows 11 PC, by three players on Wii guitars. We've tested the installer itself only in Wine, which runs Windows programs on Linux. [Bug reports](#reporting-bugs) are welcome.
 
 [Website](https://rusthero.net) · [Manual](https://rusthero.net/docs) · [Compare with Clone Hero](#rust-hero-vs-clone-hero) · [Is it safe?](#faq) · [Discussions](https://github.com/martipops/rust-hero/discussions)
 
