@@ -119,7 +119,7 @@ body:
 
         To include a sound test, close the game and run the command for your system.
 
-        - **Windows (PowerShell)** `& "$env:LOCALAPPDATA\Rust Hero\rust-hero.exe" --diagnose`
+        - **Windows (PowerShell)** `& "$env:LOCALAPPDATA\Rust Hero\rust-hero.exe" --diagnose | Out-Default`
         - **macOS** `"/Applications/Rust Hero.app/Contents/MacOS/rust-hero" --diagnose`
         - **Linux** `./rust-hero-*-linux-x86_64.AppImage --diagnose`, in the folder you downloaded it to
 
