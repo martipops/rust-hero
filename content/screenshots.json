@@ -5,7 +5,7 @@
       "file": "02-streak-flames.png",
       "title": "Streak flames",
       "alt": "Fire on the frets during a long streak in Rust Hero",
-      "version": "v0.1.0-pre.2",
+      "version": "v0.1.0-pre.10",
       "order": 1,
       "slot": "gallery"
     },
@@ -13,7 +13,7 @@
       "file": "01-star-power.png",
       "title": "Star Power",
       "alt": "Star Power lightning arcing across all five frets",
-      "version": "v0.1.0-pre.2",
+      "version": "v0.1.0-pre.10",
       "order": 2,
       "slot": "gallery"
     },
