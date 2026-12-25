@@ -44,8 +44,8 @@
     {
       "file": "08-online-lobby.png",
       "title": "Online lobby",
-      "alt": "Rust Hero online lobby with its options and song voting",
-      "version": "v0.1.0-pre.2",
+      "alt": "Rust Hero online lobby with a song vote and facts about the song",
+      "version": "v0.1.0-pre.10",
       "order": 6,
       "slot": "online"
     },
@@ -53,7 +53,7 @@
       "file": "07-browse-songs.png",
       "title": "Browse songs",
       "alt": "Searching Chorus Encore and downloading charts inside Rust Hero",
-      "version": "v0.1.0-pre.2",
+      "version": "v0.1.0-pre.10",
       "order": 7,
       "slot": "browse"
     },
@@ -61,7 +61,7 @@
       "file": "09-friends.png",
       "title": "Friends list",
       "alt": "Friends list with online status and lobby invites",
-      "version": "v0.1.0-pre.2",
+      "version": "v0.1.0-pre.10",
       "order": 8,
       "slot": "extra"
     },
