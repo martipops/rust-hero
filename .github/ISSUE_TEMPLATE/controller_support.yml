@@ -94,7 +94,7 @@ body:
     attributes:
       label: Diagnostics file
       description: |
-        With the controller plugged in, save one with **Settings > Sound > Save diagnostics** and drag it here. It lists your controllers and leaves out your name and folders.
+        With the controller plugged in, save one with **Settings > About > Save diagnostics** and drag it here. It lists your controllers and leaves out your name and folders.
 
         It's saved in:
         - **Windows:** `%APPDATA%\Rust Hero\diagnostics\`

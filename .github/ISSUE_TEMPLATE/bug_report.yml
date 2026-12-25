@@ -115,7 +115,7 @@ body:
     attributes:
       label: Diagnostics file
       description: |
-        Save one with **Settings > Sound > Save diagnostics**. Drag the file into this box after checking it for personal information.
+        Save one with **Settings > About > Save diagnostics**. Drag the file into this box after checking it for personal information.
 
         To include a sound test, close the game and run the command for your system.
 

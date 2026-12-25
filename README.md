@@ -143,7 +143,7 @@ More in the manual: [connecting your guitar](https://rusthero.net/docs/controlle
 ## Reporting bugs
 
 1. Check the [open issues](https://github.com/martipops/rust-hero/issues) to see if someone already reported it.
-2. Save a diagnostics file from **Settings > Sound > Save diagnostics**. The file leaves out your name and folders.
+2. Save a diagnostics file from **Settings > About > Save diagnostics**. The file leaves out your name and folders.
 3. [Open a bug report](https://github.com/martipops/rust-hero/issues/new?template=bug_report.yml) and attach the file.
 
 Found a security problem? Please don't open an issue. See [SECURITY.md](SECURITY.md).
