@@ -76,7 +76,7 @@ This early test build supports five-fret parts only. Windows has had the least t
 - **Play with friends.** See who’s online, invite them and vote on the next song.
 - **Missing a song? Your friend sends it.** Players in a lobby get the songs they don't have from each other.
 - **Get charts in the game.** Search Chorus Encore and download straight into your song list.
-- **Pair a Wii guitar** from the game on Linux and macOS.
+- **Pair a Wii guitar** from the game on Windows, macOS and Linux.
 
 ## Installation
 

@@ -21,7 +21,7 @@ If songs don't show up, add their folder under **Settings > Songs**. Each song n
 If a Wii remote won't connect:
 - On Linux, hold **1** and **2** on the remote while you're in a menu. Don't pair it in the system's Bluetooth settings first. If it still doesn't connect, turn on the Wii remote search under **Controllers** to keep searching for a minute.
 - On macOS, open **Controllers**, turn on **Pair a Wii remote** and press the red **SYNC** button under the battery cover. Holding 1 and 2 doesn't work on a Mac. After that first pairing, any button connects it.
-- On Windows, pair the remote with your computer first, then press **A** on it.
+- On Windows, open **Controllers** and hold **1** and **2** on the remote, or press its red **SYNC** button. There's nothing to set up in Windows' Bluetooth settings.
 
 If a USB guitar has its buttons mixed up, open it under **Controllers** and run **Guided Setup**.
 
