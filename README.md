@@ -63,7 +63,7 @@ This early test build supports five-fret parts only. Windows has had the least t
 <table>
   <tr>
     <td width="50%"><img src=".github/assets/screenshots/08-online-lobby.png" alt="An online lobby with a song vote and facts about the song"></td>
-    <td width="50%"><img src=".github/assets/screenshots/09-friends.png" alt="The friends list with an invite"></td>
+    <td width="50%"><img src=".github/assets/screenshots/09-friends.png" alt="The friends list with an invite and a friend request"></td>
   </tr>
 </table>
 

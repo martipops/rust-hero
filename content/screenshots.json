@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "items": [
     {
       "file": "02-streak-flames.png",
@@ -45,7 +45,7 @@
       "file": "08-online-lobby.png",
       "title": "Online lobby",
       "alt": "Rust Hero online lobby with a song vote and facts about the song",
-      "version": "v0.1.0-pre.10",
+      "version": "v0.1.0-pre.11",
       "order": 6,
       "slot": "online"
     },
@@ -60,8 +60,8 @@
     {
       "file": "09-friends.png",
       "title": "Friends list",
-      "alt": "Friends list with online status and lobby invites",
-      "version": "v0.1.0-pre.10",
+      "alt": "Friends list with a lobby invite, a friend request and who is online",
+      "version": "v0.1.0-pre.11",
       "order": 8,
       "slot": "extra"
     },
