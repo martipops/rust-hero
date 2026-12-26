@@ -24,7 +24,7 @@
     {
       "id": "controllers-wii-usb",
       "title": "In-game Wii guitar pairing and USB guitar support",
-      "summary": "Pair Wii guitars from inside the game on Linux and macOS. Built-in profiles for Xbox 360, PS3, Rock Band, Riffmaster, CRKD, Santroller, and Raphnet guitars, plus Guided Setup, which takes about 15 seconds, for everything else.",
+      "summary": "Pair Wii guitars from inside the game on Windows, macOS and Linux. Built-in profiles for Xbox 360, PS3, Rock Band, Riffmaster, CRKD, Santroller, and Raphnet guitars, plus Guided Setup, which takes about 15 seconds, for everything else.",
       "category": "Controllers",
       "status": "shipped",
       "progress": 6,
